@@ -37,7 +37,7 @@
 | Claude Code or Claude Desktop | Add the AllForOne marketplace and choose Minimal or Full | Skills, commands, a local MCP server, a session bootstrap, and portable memory |
 | Codex CLI or ChatGPT desktop | Add the AllForOne marketplace and choose Minimal or Full | Portable skills and public references |
 | ChatGPT web | Upload the ChatGPT ZIP to a workspace, or add its files to a Project | A writing, planning, and software review workflow with four public references |
-| Qoder | Choose Minimal or Full, or import the Qoder ZIP | Qoder skills, commands, MCP, memory scaffolding, optional upstreams, and update checks |
+| Qoder | Choose Minimal or Full, or import the Qoder ZIP | Qoder skills, commands, MCP, memory scaffolding, optional upstreams, multi-role orchestration, and update checks |
 
 ### Claude Code and Claude Desktop
 

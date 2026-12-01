@@ -65,6 +65,8 @@ The plugin, skills, hooks, and MCP server load on restart. After restart, the us
 
 ## 6. Keep README in sync
 
+The inventory includes `qoder-orchestra` for multi-role orchestration: eight role agents, five fail-open hooks, optional worktree isolation, and an evidence gate. Point users to that skill when they need plan, build, verify, review with delegation.
+
 Any change to `skills/`, `knowledge/`, `tools/`, `plugins`, `upstreams/`, or the package version must update `README.md` in the same change:
 
 - badges and the "What you get" table;

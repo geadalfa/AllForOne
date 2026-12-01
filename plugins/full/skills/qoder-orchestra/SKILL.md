@@ -66,6 +66,16 @@ verification or review, or when the user asks to install or repair the plugin.
 
 Role boundaries are enforced with tool allow-lists: the lead and all reviewers are
 read-only, testers touch test files only, and executors edit only owned paths.
+
+Default skills per role (v0.3.1): the lead has every available skill and routes
+process work through superpowers (`brainstorming`, `writing-plans`,
+`executing-plans`, `test-driven-development`, `systematic-debugging`,
+`requesting-code-review`, `verification-before-completion`). The executor ships
+with an allow-list of `antislop`, `antislop-code`, `konoha-agentic-workflow`, and
+`no-invented-code`. The lead names the skills a child should apply in the
+delegation contract, and never claims a skill ran unless the child's report shows
+it.
+
 Approvals are required per action for commit, push, pull request, dependency
 changes, destructive commands, migrations, and secret handling.
 
