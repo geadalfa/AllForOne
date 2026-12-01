@@ -18,6 +18,7 @@ These are deterministic helpers. They are optional; every skill still works with
 | `mfg_unlock_setup.py` | Detect the GPU, choose an MFG route, inspect/install/verify/revert MFG Unlock or DLSS Unlocked, and back up proxy stacks. | Windows, RTX 20/30/40/50 |
 | `corporate_firewall.py` | Rewrite blunt or risky messages into executive-safe language. | Python 3.10+ |
 | `n8n_workflow_tool.py` | Inventory, export, activate, and audit n8n workflows through the public REST API with secret redaction. | Python 3.10+, n8n instance and API key |
+| `qoder_orchestra_setup.py` | Verify the Qoder Orchestra agents, hooks, plugin cache, and session markers without editing anything. | Python 3.10+ |
 | `macos-ocr.swift` | Native Vision OCR helper. | macOS 13+, Swift toolchain |
 
 ## Examples

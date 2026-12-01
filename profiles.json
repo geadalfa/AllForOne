@@ -54,7 +54,8 @@
       "konoha-agentic-workflow",
       "reverse-engineer-anything",
       "github-release-sync",
-      "cli-hub-meta-skill"
+      "cli-hub-meta-skill",
+      "qoder-orchestra"
     ],
     "frontend": [
       "anti-slop-ui-design",

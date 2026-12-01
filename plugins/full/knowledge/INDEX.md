@@ -14,6 +14,7 @@ Read this file first. Open only the one to three documents the task needs. All d
 | `polyglot_architecture_and_graph_code_intelligence.md` | You are navigating a cross-language codebase or building an impact graph. |
 | `hkuds_cli_anything_agent_native_cli.md` | You are finding or installing an agent-native CLI for desktop software. |
 | `better_harness_agent_work_loop.md` | You are auditing the coding-agent workflow, reading a harness report, or planning a scoped delivery repair. |
+| `qoder_orchestra_multi_role_orchestration.md` | You are designing or auditing a multi-role coding-agent workflow with an evidence gate. |
 
 ## UI, writing, and research
 
