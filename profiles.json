@@ -123,7 +123,10 @@
     "gaming": [
       "mfg-unlock-installer",
       "windows-gaming-optimizer",
-      "automated-game-modding"
+      "automated-game-modding",
+      "roblox-game-development",
+      "roblox-asset-production",
+      "roblox-studio-automation"
     ],
     "documents": [
       "document-ocr-and-conversion",
@@ -197,7 +200,10 @@
       "n8n_workflow_automation.md"
     ],
     "gaming": [
-      "dlss_mfg_unlock_non_rtx50.md"
+      "dlss_mfg_unlock_non_rtx50.md",
+      "roblox_game_development_stack.md",
+      "roblox_asset_creation_pipeline.md",
+      "roblox_agent_tooling_and_mcp.md"
     ],
     "documents": [
       "high_precision_ocr_and_document_conversion.md",

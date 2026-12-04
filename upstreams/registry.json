@@ -286,6 +286,162 @@
         "type": "reference",
         "note": "Install from Obsidian community plugins or the GitHub release; requires Obsidian 1.7.2+ desktop and a signed-in qodercli. No code is vendored."
       }
+    },
+    {
+      "id": "roblox-brain",
+      "repo": "https://github.com/TabooHarmony/roblox-brain.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Curated Roblox knowledge skills for coding agents, benchmarked on real Roblox tasks and organized into core, design, gameplay, and tools libraries.",
+      "install": {
+        "type": "reference",
+        "note": "Optional local skill pack; not redistributed by AllForOne. Install with `npx skills add TabooHarmony/roblox-brain` or copy the skill folders into the agent's skill directory."
+      }
+    },
+    {
+      "id": "roblox-dev-skill",
+      "repo": "https://github.com/MSayib/roblox-dev-skill.git",
+      "branch": "master",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Version-stamped Roblox and Luau expert skill covering engine APIs, architecture, anti-exploit security, and Studio MCP workflows.",
+      "install": {
+        "type": "reference",
+        "note": "Optional local skill; not redistributed by AllForOne. Version-stamped against a specific Studio and Luau release; re-check after Studio updates."
+      }
+    },
+    {
+      "id": "el4cteo-roblox-skills",
+      "repo": "https://github.com/EL4CTEO/roblox-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Twenty-three Roblox agent skills with CI-checked Luau examples, covering architecture, networking, security, data, monetization, UI, performance, testing, and Studio MCP.",
+      "install": {
+        "type": "reference",
+        "note": "Optional local skill pack; not redistributed by AllForOne. Supports Claude Code, Codex, Cursor, Gemini CLI, and Studio Assistant."
+      }
+    },
+    {
+      "id": "ashexplained-roblox-skills",
+      "repo": "https://github.com/AshExplained/roblox-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Forty Roblox lifecycle skills from idea and Luau architecture through monetization, retention, live operations, security, and release.",
+      "install": {
+        "type": "reference",
+        "note": "Optional local skill pack; not redistributed by AllForOne. Includes a vertical-slice workflow that keeps an agent from building a whole game in one pass."
+      }
+    },
+    {
+      "id": "roblox-game-template",
+      "repo": "https://github.com/Valentindghjg/roblox-game-template.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Roblox project template with an agent pipeline for planning, implementation, playtest, and review, plus Blender art and CI skills.",
+      "install": {
+        "type": "reference",
+        "note": "Optional template and skill pack; not redistributed by AllForOne. Use it as a project scaffold, not as a runtime dependency."
+      }
+    },
+    {
+      "id": "rodesigner-roblox-skills",
+      "repo": "https://github.com/RoDesignerAI/roblox-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Roblox production skills for game UI, effects, Blender export, store art, character and combat systems, launch, and release automation.",
+      "install": {
+        "type": "reference",
+        "note": "Optional local skill pack; not redistributed by AllForOne. Asset and UI guidance supplements the AllForOne Roblox skills."
+      }
+    },
+    {
+      "id": "rojo-roblox-skill",
+      "repo": "https://github.com/KanzeroG/rojo-roblox-skill.git",
+      "branch": "main",
+      "license": "Do Whatever, Honestly (v1)",
+      "profiles": ["gaming"],
+      "description": "A focused skill for structured Rojo projects: filesystem layout, Wally packages, Knit services and controllers, ProfileService data, and Studio MCP workflows.",
+      "install": {
+        "type": "reference",
+        "note": "Optional local skill; not redistributed by AllForOne. Pair it with the rojo tool itself."
+      }
+    },
+    {
+      "id": "rbxui-studio",
+      "repo": "https://github.com/MarkRuiz00/RbxUiStudio.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Roblox UI skill and Figma-style editor with an MCP server and Studio plugin for building real Roblox Instances from a JSON tree.",
+      "install": {
+        "type": "reference",
+        "note": "Optional UI tooling; not redistributed by AllForOne. The editor and MCP server are installed from upstream."
+      }
+    },
+    {
+      "id": "blender-agent-studio",
+      "repo": "https://github.com/ifBars/blender-agent-studio.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Blender agent skills and a local MCP workflow for modeling, procedural geometry, characters, animation, validation, rendering, and simulation.",
+      "install": {
+        "type": "reference",
+        "note": "Optional asset-production pack; not redistributed by AllForOne. Requires Blender and its local MCP integration."
+      }
+    },
+    {
+      "id": "greedychipmunk-agent-skills",
+      "repo": "https://github.com/greedychipmunk/agent-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "Portable agent skill library with a Roblox game development entry point among its DevOps, observability, and framework skills.",
+      "install": {
+        "type": "reference",
+        "note": "Optional skill library; not redistributed by AllForOne. Only the Roblox entry point is relevant to this stack."
+      }
+    },
+    {
+      "id": "awesome-gamedev-agent-skills",
+      "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "profiles": ["gaming"],
+      "description": "Seventy-nine cross-engine game development skills and a router, with Roblox coverage for Luau, data stores, UI, networking, characters, physics, studio workflow, and simulator economy.",
+      "install": {
+        "type": "reference",
+        "note": "Optional skill library; not redistributed by AllForOne. The Roblox subset and a few engine-neutral game-feel assets are the relevant parts."
+      }
+    },
+    {
+      "id": "robloxstudio-mcp",
+      "repo": "https://github.com/Chrrxs/robloxstudio-mcp.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["gaming"],
+      "description": "MCP server and Studio plugin for Roblox runtime debugging, playtest control, screenshots and input, multiplayer testing, profilers, and per-peer server or client evaluation.",
+      "install": {
+        "type": "reference",
+        "note": "Install with `npx -y @chrrxs/robloxstudio-mcp@latest --auto-install-plugin`. Requires the Studio plugin, a Studio restart, and Allow HTTP Requests in the place."
+      }
+    },
+    {
+      "id": "rojo",
+      "repo": "https://github.com/rojo-rbx/rojo.git",
+      "branch": "master",
+      "license": "MPL-2.0",
+      "profiles": ["gaming"],
+      "description": "Filesystem sync and build tool that lets Roblox projects use professional version control and external tooling.",
+      "install": {
+        "type": "reference",
+        "note": "Install with winget, Aftman, or the official release. Put Rojo.rbxm in the Studio Plugins folder and keep the project as the source of truth."
+      }
     }
   ]
 }

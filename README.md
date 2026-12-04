@@ -12,10 +12,10 @@
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Qoder-plugin-27BD51?style=flat-square" alt="Qoder plugin"></a>
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?style=flat-square" alt="Claude Code plugin"></a>
   <img src="https://img.shields.io/badge/version-0.3.1-6b7280?style=flat-square" alt="Version 0.3.1">
-  <img src="https://img.shields.io/badge/skills-83-7c3aed?style=flat-square" alt="83 skills">
-  <img src="https://img.shields.io/badge/knowledge-43-0ea5e9?style=flat-square" alt="43 knowledge documents">
+  <img src="https://img.shields.io/badge/skills-86-7c3aed?style=flat-square" alt="86 skills">
+  <img src="https://img.shields.io/badge/knowledge-46-0ea5e9?style=flat-square" alt="46 knowledge documents">
   <img src="https://img.shields.io/badge/MCP-server-f59e0b?style=flat-square" alt="Built-in MCP server">
-  <img src="https://img.shields.io/badge/upstreams-23-ef4444?style=flat-square" alt="23 upstream repositories">
+  <img src="https://img.shields.io/badge/upstreams-36-ef4444?style=flat-square" alt="36 upstream repositories">
   <img src="https://img.shields.io/badge/license-Noncommercial-f59e0b?style=flat-square" alt="PolyForm Noncommercial 1.0.0">
   <img src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 18+">
 </p>
@@ -41,12 +41,12 @@
 
 ### Claude Code and Claude Desktop
 
-Use the Claude marketplace. Full covers the 83 skills and 43 knowledge documents in the [AllForOne inventory](#what-you-get); Minimal is generated from the same inventory and carries a curated quarter of it. No hand-maintained count exists to drift.
+Use the Claude marketplace. Full covers the 86 skills and 46 knowledge documents in the [AllForOne inventory](#what-you-get); Minimal is generated from the same inventory and carries a curated quarter of it. No hand-maintained count exists to drift.
 
 | Edition | Skills | AllForOne guides | Includes |
 |---|---:|---:|---|
-| **AllForOne Claude Minimal** | 22 | 11 | A quarter of the inventory, the reference library, the five commands, the local MCP server, and portable memory. |
-| **AllForOne Claude Full** | 83 | 43 | Complete skill inventory, the indexed knowledge library, all deterministic tools, the local MCP server, and portable memory. |
+| **AllForOne Claude Minimal** | 23 | 12 | A quarter of the inventory, the reference library, the five commands, the local MCP server, and portable memory. |
+| **AllForOne Claude Full** | 86 | 46 | Complete skill inventory, the indexed knowledge library, all deterministic tools, the local MCP server, and portable memory. |
 
 ```sh
 claude plugin marketplace add geadalfa/AllForOne
@@ -66,12 +66,12 @@ Verify with `claude plugin list`, then run `/reload-plugins` or start a new sess
 
 ### Codex and ChatGPT desktop
 
-Choose one edition. Full covers the 83 skills and 43 knowledge documents in the [AllForOne inventory](#what-you-get), with Codex paths and workflows for the local tools and memory. Minimal is generated from the same inventory and carries a curated quarter of it.
+Choose one edition. Full covers the 86 skills and 46 knowledge documents in the [AllForOne inventory](#what-you-get), with Codex paths and workflows for the local tools and memory. Minimal is generated from the same inventory and carries a curated quarter of it.
 
 | Edition | Skills | AllForOne guides | Includes |
 |---|---:|---:|---|
-| **AllForOne Minimal** | 22 | 11 | A quarter of the inventory: engineering, exact output, technical writing, software QA, security research, and a reference library. |
-| **AllForOne Full** | 83 | 43 | Complete skill inventory, the indexed knowledge library, local helper scripts, and Codex-local memory. |
+| **AllForOne Minimal** | 23 | 12 | A quarter of the inventory: engineering, exact output, technical writing, software QA, security research, and a reference library. |
+| **AllForOne Full** | 86 | 46 | Complete skill inventory, the indexed knowledge library, local helper scripts, and Codex-local memory. |
 
 Both editions load skills from the installed plugin. Individual workflows may require Python, Node.js, a supported operating system, or an authorized external CLI or MCP connection. Minimal includes a quarter of the deterministic tools; Full includes all of them. The marketplace pattern comes from [anti-slop](https://github.com/miqdadbadjuber/anti-slop/blob/7f6a03df2931c12cb244dc4ab14ee4866b0ac2ba/README.md#codex---plugin).
 
@@ -137,15 +137,15 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 
 | Component | Count | What it does |
 |---|---:|---|
-| Skills | 83 | Routed workflows for engineering, security, finance, writing, research, UI, documents, gaming, automation, and LLM work. |
-| Knowledge documents | 43 | Public reference material loaded one to three files at a time, never all at once. |
+| Skills | 86 | Routed workflows for engineering, security, finance, writing, research, UI, documents, gaming, automation, and LLM work. |
+| Knowledge documents | 46 | Public reference material loaded one to three files at a time, never all at once. |
 | Deterministic tools | 16 | Token-efficient reads, web capture, document conversion, finance math, spec tracking, display analysis, n8n automation, DLSS MFG setup, and more. |
 | MCP server | 1 | `allforone` stdio server with status, knowledge search, skill listing, memory search/add, update check, and policy tools. |
 | Memory | Local scaffold | `MEMORY.md`, topic files, and a secret-rejecting `memory_add` tool. Never published. |
 | Commands | 5 | `/allforone-install`, `/allforone-status`, `/allforone-update`, `/allforone-knowledge`, `/allforone-memory`. |
 | Hooks | SessionStart | Injects a compact bootstrap and starts the daily update check in the background. |
 | Client editions | 4 | Qoder plugin, Claude Code Minimal and Full, Codex Minimal and Full. ChatGPT web ships as its own ZIP. |
-| Upstream packs | 23 | Selected by profile. The defensive review guide is bundled locally. |
+| Upstream packs | 36 | Selected by profile. The defensive review guide is bundled locally. |
 
 ## Minimal vs Full
 
@@ -154,12 +154,12 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 | Inventory share | A curated quarter (auto-scaled) | 100% |
 | Core skills | A quarter by default | All |
 | Chosen profile skills | Add on top | All |
-| Knowledge documents | A quarter plus matching docs | All 43 |
-| Tools | A quarter | All 15 |
+| Knowledge documents | A quarter plus matching docs | All 46 |
+| Tools | A quarter | All 16 |
 | MCP server | Yes | Yes |
 | Local memory scaffold | Yes | Yes |
 | Claude edition | Same quarter | Same 100% |
-| Upstream repositories | Matching profiles only | All 23 |
+| Upstream repositories | Matching profiles only | All 36 |
 | Install time | Short | Longer; clones every tracked repository |
 
 `profiles.json` stores `minimalShare: 0.25`. The installer computes `ceil(25%)` of the live skill, knowledge, and tool inventory, then fills from the curated core lists. Add a new skill, document, tool, or upstream and the Minimal edition grows with it on the next build; no hand-maintained count exists to drift.
@@ -303,6 +303,20 @@ Manual Qoder import:
 | [Better Harness](https://github.com/QoderAI/better-harness) | MIT | Engineering profile; reference clone. Qoder Desktop ships a built-in entry point and the standalone CLI is installed from npm. |
 | [Qoderian](https://github.com/QoderAI/Qoderian) | MIT (portions derived from Claudian) | Documents and research profiles; reference clone. The Obsidian plugin is installed by the user from Obsidian's community list or a GitHub release. |
 
+| [roblox-brain](https://github.com/TabooHarmony/roblox-brain) | MIT | Gaming profile; optional local skill pack, upstream tracked. |
+| [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) | MIT | Gaming profile; version-stamped Roblox and Luau skill. |
+| [roblox-skills (EL4CTEO)](https://github.com/EL4CTEO/roblox-skills) | MIT | Gaming profile; broad Roblox skill library with CI-checked Luau examples. |
+| [roblox-skills (AshExplained)](https://github.com/AshExplained/roblox-skills) | MIT | Gaming profile; full Roblox lifecycle skills from idea to live operations. |
+| [roblox-game-template](https://github.com/Valentindghjg/roblox-game-template) | MIT | Gaming profile; project template and agent workflow skills. |
+| [roblox-skills (RoDesignerAI)](https://github.com/RoDesignerAI/roblox-skills) | MIT | Gaming profile; UI, effects, Blender export, and store art skills. |
+| [rojo-roblox-skill](https://github.com/KanzeroG/rojo-roblox-skill) | Do Whatever, Honestly (v1) | Gaming profile; structured Rojo project skill. |
+| [RbxUiStudio](https://github.com/MarkRuiz00/RbxUiStudio) | MIT | Gaming profile; Roblox UI skill, editor, MCP server, and plugin. |
+| [blender-agent-studio](https://github.com/ifBars/blender-agent-studio) | MIT | Gaming profile; Blender asset creation and validation skills. |
+| [agent-skills (greedychipmunk)](https://github.com/greedychipmunk/agent-skills) | MIT | Gaming profile; portable library with a Roblox entry point. |
+| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 | Gaming profile; cross-engine skills with Roblox coverage. |
+| [robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp) | MIT | Gaming profile; runtime debugging, playtests, profilers, and multiplayer testing. |
+| [rojo](https://github.com/rojo-rbx/rojo) | MPL-2.0 | Gaming profile; filesystem sync and builds for Roblox projects. |
+
 Full notices and license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `licenses/`.
 
 ## Full inventory
@@ -312,7 +326,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 <!-- INVENTORY:START -->
 
 <details>
-<summary><b>Skills (83)</b> — click to expand</summary>
+<summary><b>Skills (86)</b> — click to expand</summary>
 
 | Skill | What it does |
 |---|---|
@@ -388,6 +402,9 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `qoder-orchestra` | Use when a coding task in Qoder needs multi-role orchestration — plan, build, verify, review with an independent evidence gate — or when installing, verifying, or troubleshooting the qoder-orchestra plugin and its user agents. Sets up eight role agents, fail-open hooks, optional worktree isolation, and durable task state. |
 | `reality-check` | Verify an app as a real user would experience it and return evidence for every finding, rather than relying only on code reads or unit tests. |
 | `reverse-engineer-anything` | Compare local software artifacts using file inventories, build metadata, version information, and hashes. |
+| `roblox-asset-production` | Plan and produce Roblox assets with a repeatable pipeline: art direction, low-poly meshes, materials, UI, VFX, audio, store art, licensing, and device-aware budgets. |
+| `roblox-game-development` | Build, review, and ship Roblox experiences end to end with Studio, Luau, server-authoritative systems, Rojo, Studio MCP, playtests, and the 2026 publishing gates. |
+| `roblox-studio-automation` | Connect agents to Roblox Studio with the built-in MCP proxy, robloxstudio-mcp, and Rojo; covers setup, tool maps, playtest loops, and failure recovery. |
 | `socratic-tutor` | Structured Socratic tutoring when the user explicitly asks to be taught, quizzed, or drilled to mastery: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. |
 | `software-qa-and-ui-testing` | Software testing standards, UI state synchronization verification, and multi-item test automation to deterministically detect functional and visual bugs using Playwright, CDP, and the SFDPOT heuristic. |
 | `spec-driven-development` | Apply Spec-Driven Development (OpenSpec) workflow to design, propose, implement, and archive features with strict interface contracts, bounded blast radius, and 1:1 unit test parity before writing code. |
@@ -403,7 +420,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 </details>
 
 <details>
-<summary><b>Knowledge documents (43)</b> — click to expand</summary>
+<summary><b>Knowledge documents (46)</b> — click to expand</summary>
 
 | Document | What it covers |
 |---|---|
@@ -442,6 +459,9 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `qoderian_obsidian_qoder_cli.md` | You are setting up or evaluating Qoder CLI inside an Obsidian vault. |
 | `qoder_orchestra_multi_role_orchestration.md` | You are designing or auditing a multi-role coding-agent workflow with an evidence gate. |
 | `reading_habit_psychology.md` | You need the evidence summary on reading habits. |
+| `roblox_agent_tooling_and_mcp.md` | You are connecting an agent to Studio or debugging MCP and Rojo automation. |
+| `roblox_asset_creation_pipeline.md` | You are producing or reviewing Roblox meshes, UI, audio, or store art. |
+| `roblox_game_development_stack.md` | You are planning, building, or publishing a Roblox experience. |
 | `ruview_wifi_csi_sensing.md` | You are working with WiFi CSI sensing or its simulation. |
 | `socratic_tutoring_method.md` | You are teaching, drilling, or assessing a learner to mastery with a Socratic protocol. |
 | `software_qa_and_testing_discipline.md` | You need a test plan, regression gates, or UI state verification. |
@@ -507,7 +527,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `commands/ (5)` | User commands: install, status, update, knowledge, and memory. |
 | `hooks/hooks.json` | SessionStart bootstrap plus the daily cached update check. |
 | `profiles.json` | Core set plus 12 profiles: engineering, frontend, security, finance, writing, research, automation, gaming, documents, creative, llm, data. |
-| `upstreams/registry.json` | Registry of 23 tracked third-party repositories and their install mode. |
+| `upstreams/registry.json` | Registry of 36 tracked third-party repositories and their install mode. |
 | `lib/ + bin/` | Installer, updater, Qoder registration, state, memory, and CLI entry point. |
 | `scripts/` | Validate the manifest and assets, run the privacy scan, and build the release ZIP. |
 | `tests/` | Installer, updater, manifest, MCP, hook, and release-pack tests. |
@@ -554,13 +574,13 @@ AllForOne/
 ├── .mcp.json                     built-in MCP server declaration
 ├── hooks/hooks.json              SessionStart bootstrap
 ├── commands/                     five user-invocable commands
-├── skills/                       83 skills, one folder per skill
-├── knowledge/                    43 public knowledge documents and INDEX.md
+├── skills/                       86 skills, one folder per skill
+├── knowledge/                    46 public knowledge documents and INDEX.md
 ├── tools/                        16 deterministic helpers
 ├── memory/                       empty local-memory templates
 ├── lib/                          installer, updater, Qoder registration, Claude payload
 ├── bin/                          CLI and MCP server
-├── upstreams/registry.json       23 tracked third-party repositories
+├── upstreams/registry.json       36 tracked third-party repositories
 ├── profiles.json                 core, minimalShare, profiles, and knowledge/tool mapping
 ├── plugins/                      Generated Claude and Codex Minimal and Full editions
 ├── integrations/                 Claude and Codex adaptations plus ChatGPT Workbench source

@@ -80,6 +80,9 @@ Read this file first. Open only the one to three documents the task needs. All d
 | Document | Use when |
 |---|---|
 | `dlss_mfg_unlock_non_rtx50.md` | You need DLSS multi-frame generation on RTX 20/30/40, are installing or reverting MFG Unlock or DLSS Unlocked, or must verify frame-generation telemetry. |
+| `roblox_game_development_stack.md` | You are planning, building, or publishing a Roblox experience. |
+| `roblox_asset_creation_pipeline.md` | You are producing or reviewing Roblox meshes, UI, audio, or store art. |
+| `roblox_agent_tooling_and_mcp.md` | You are connecting an agent to Roblox Studio or debugging MCP and Rojo automation. |
 
 ## Privacy rule
 

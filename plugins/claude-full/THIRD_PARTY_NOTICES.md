@@ -47,6 +47,26 @@ These are cloned into the AllForOne state directory when the matching profile or
 | [QoderAI/better-harness](https://github.com/QoderAI/better-harness) | MIT | Reference clone only. Qoder Desktop bundles an entry point; the standalone CLI is the npm package `@qoder-ai/better-harness`, not redistributed here. |
 | [QoderAI/Qoderian](https://github.com/QoderAI/Qoderian) | MIT (portions derived from Claudian, MIT) | Reference clone only. The Obsidian plugin is installed by the user from Obsidian's community list or a GitHub release, not redistributed here. |
 
+## Roblox upstreams
+
+These repositories informed the Roblox skills and knowledge documents. No third-party Roblox skill text is vendored in AllForOne; the three AllForOne Roblox skills are original summaries that cite these sources.
+
+| Repository | License | Use |
+|---|---|---|
+| [TabooHarmony/roblox-brain](https://github.com/TabooHarmony/roblox-brain) | MIT | Reference skill pack. |
+| [MSayib/roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) | MIT | Reference skill. |
+| [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills) | MIT | Reference skill pack. |
+| [AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills) | MIT | Reference skill pack. |
+| [Valentindghjg/roblox-game-template](https://github.com/Valentindghjg/roblox-game-template) | MIT | Reference template and skill pack. |
+| [RoDesignerAI/roblox-skills](https://github.com/RoDesignerAI/roblox-skills) | MIT | Reference asset and UI skill pack. |
+| [KanzeroG/rojo-roblox-skill](https://github.com/KanzeroG/rojo-roblox-skill) | Do Whatever, Honestly (v1) | Reference Rojo skill. |
+| [MarkRuiz00/RbxUiStudio](https://github.com/MarkRuiz00/RbxUiStudio) | MIT | Reference UI skill, editor, and MCP server. |
+| [ifBars/blender-agent-studio](https://github.com/ifBars/blender-agent-studio) | MIT | Reference Blender skill pack. |
+| [greedychipmunk/agent-skills](https://github.com/greedychipmunk/agent-skills) | MIT | Reference skill library with a Roblox entry point. |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 | Reference cross-engine skill library. |
+| [Chrrxs/robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp) | MIT | Reference MCP server and Studio plugin; installed by the user. |
+| [rojo-rbx/rojo](https://github.com/rojo-rbx/rojo) | MPL-2.0 | Reference tool; installed from the official release, not redistributed. |
+
 ## Media
 
 The README uses two pieces of fan media:
