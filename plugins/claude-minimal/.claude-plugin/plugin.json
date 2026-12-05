@@ -1,7 +1,7 @@
 {
   "name": "allforone-minimal",
   "displayName": "AllForOne Claude Minimal",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "A curated quarter of the Full inventory for Claude Code: engineering, design, writing, QA, and security research, plus a reference library.",
   "author": {
     "name": "AllForOne Contributors"

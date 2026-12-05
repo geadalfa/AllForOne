@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Qoder-plugin-27BD51?style=flat-square" alt="Qoder plugin"></a>
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?style=flat-square" alt="Claude Code plugin"></a>
-  <img src="https://img.shields.io/badge/version-0.3.1-6b7280?style=flat-square" alt="Version 0.3.1">
+  <img src="https://img.shields.io/badge/version-0.4.0-6b7280?style=flat-square" alt="Version 0.4.0">
   <img src="https://img.shields.io/badge/skills-95-7c3aed?style=flat-square" alt="95 skills">
   <img src="https://img.shields.io/badge/knowledge-52-0ea5e9?style=flat-square" alt="52 knowledge documents">
   <img src="https://img.shields.io/badge/MCP-server-f59e0b?style=flat-square" alt="Built-in MCP server">
@@ -58,7 +58,7 @@ claude plugin install allforone-full@allforone
 
 Verify with `claude plugin list`, then run `/reload-plugins` or start a new session. Skills run as `/allforone-full:<skill>`. The five commands are `/allforone-full:install`, `:status`, `:update`, `:knowledge`, and `:memory`. To switch editions, uninstall the current one first with `claude plugin uninstall <edition>@allforone`.
 
-**Claude Desktop.** Open **Customize → Plugins → Add → Add marketplace**, enter `geadalfa/AllForOne`, then add one edition. Skills and commands load in chat and desktop sessions. The local MCP server and the session bootstrap run in Claude Code and in Cowork sessions that run on your machine; chat conversations skip local servers. To upload an edition manually, download [allforone-0.3.1.claude-minimal.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.3.1/allforone-0.3.1.claude-minimal.zip) or [allforone-0.3.1.claude-full.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.3.1/allforone-0.3.1.claude-full.zip) and use **Add → Upload plugin**. Each ZIP holds one edition with its `.claude-plugin/plugin.json` at the root.
+**Claude Desktop.** Open **Customize → Plugins → Add → Add marketplace**, enter `geadalfa/AllForOne`, then add one edition. Skills and commands load in chat and desktop sessions. The local MCP server and the session bootstrap run in Claude Code and in Cowork sessions that run on your machine; chat conversations skip local servers. To upload an edition manually, download [allforone-0.4.0.claude-minimal.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.4.0/allforone-0.4.0.claude-minimal.zip) or [allforone-0.4.0.claude-full.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.4.0/allforone-0.4.0.claude-full.zip) and use **Add → Upload plugin**. Each ZIP holds one edition with its `.claude-plugin/plugin.json` at the root.
 
 **Desktop MCP without the marketplace.** Add the server to the Claude Desktop MCP configuration, replacing the placeholder with this repository's path. The template is in [`integrations/claude/claude_desktop_config.example.json`](integrations/claude/claude_desktop_config.example.json). The server exposes status, knowledge search and read, skill listing, memory search and add, update check, and policy. Memory stays in `~/.allforone/memory` and is shared with the Qoder and Codex editions.
 
@@ -98,7 +98,7 @@ If you used the v0.2.0 `npx` installer, remove that copy with `npx --yes github:
 
 ### ChatGPT web
 
-Download [allforone-0.3.1.chatgpt.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.3.1/allforone-0.3.1.chatgpt.zip). Choose the route available in your account.
+Download [allforone-0.4.0.chatgpt.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.4.0/allforone-0.4.0.chatgpt.zip). Choose the route available in your account.
 
 - **Workspace plugin.** An administrator with plugin upload access can upload the ZIP in the workspace plugin settings and enable it for the intended users.
 - **Personal Project.** Extract the ZIP. Open a ChatGPT Project and add the four Markdown files from `skills/allforone-workbench/references/` as project sources. Copy the body of `skills/allforone-workbench/SKILL.md`, starting below the closing `---`, into the Project instructions. Start a chat inside that Project and ask it to review a draft against the references.
@@ -110,13 +110,13 @@ The web edition uses text instructions and uploaded files. It needs no local exe
 Minimal installs a curated quarter of the full inventory, plus any extra profiles you choose. The quarter is recalculated from the live inventory on every release, so new skills, documents, and tools stay proportional. Full installs the complete public Qoder pack. Choose one command.
 
 ```sh
-npx --yes github:geadalfa/AllForOne#v0.3.1 install --minimal
-npx --yes github:geadalfa/AllForOne#v0.3.1 install --full
+npx --yes github:geadalfa/AllForOne#v0.4.0 install --minimal
+npx --yes github:geadalfa/AllForOne#v0.4.0 install --full
 ```
 
-For manual installation, download [allforone-0.3.1.qoder.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.3.1/allforone-0.3.1.qoder.zip). Open **Settings → Plugins → + Create Plugin → Import from local folder or ZIP**, enable AllForOne, and restart Qoder. The Qoder CLI installation protocol for assistants is in [AGENTS.md](AGENTS.md).
+For manual installation, download [allforone-0.4.0.qoder.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.4.0/allforone-0.4.0.qoder.zip). Open **Settings → Plugins → + Create Plugin → Import from local folder or ZIP**, enable AllForOne, and restart Qoder. The Qoder CLI installation protocol for assistants is in [AGENTS.md](AGENTS.md).
 
-The sections below describe the Qoder edition. The [release page](https://github.com/geadalfa/AllForOne/releases/tag/v0.3.1) lists downloadable files and their SHA-256 checksums.
+The sections below describe the Qoder edition. The [release page](https://github.com/geadalfa/AllForOne/releases/tag/v0.4.0) lists downloadable files and their SHA-256 checksums.
 
 ## DLSS MFG on RTX 20/30/40
 
@@ -169,8 +169,8 @@ Profiles: `engineering`, `frontend`, `security`, `finance`, `writing`, `research
 Non-interactive minimal install:
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.3.1 install --minimal --yes
-npx --yes github:geadalfa/AllForOne#v0.3.1 install --minimal --profiles engineering,security --yes
+npx --yes github:geadalfa/AllForOne#v0.4.0 install --minimal --yes
+npx --yes github:geadalfa/AllForOne#v0.4.0 install --minimal --profiles engineering,security --yes
 ```
 
 ## How it works
@@ -211,14 +211,14 @@ Auto-update is **on by default** for both the plugin and the upstream repositori
 Disable later:
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.3.1 config autoUpdate.self false
-npx --yes github:geadalfa/AllForOne#v0.3.1 config autoUpdate.upstreams false
+npx --yes github:geadalfa/AllForOne#v0.4.0 config autoUpdate.self false
+npx --yes github:geadalfa/AllForOne#v0.4.0 config autoUpdate.upstreams false
 ```
 
 Force a check:
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.3.1 update --force
+npx --yes github:geadalfa/AllForOne#v0.4.0 update --force
 ```
 
 ## Privacy
@@ -270,7 +270,7 @@ Manual Qoder import:
 ## After install
 
 1. Restart Qoder.
-2. Run `npx --yes github:geadalfa/AllForOne#v0.3.1 status`, or `/allforone-status`.
+2. Run `npx --yes github:geadalfa/AllForOne#v0.4.0 status`, or `/allforone-status`.
 3. Confirm the version, plugin path, skill count, and update flags.
 4. Try a task that crosses domains, for example: “Review this diff, check the UI against the anti-slop rules, and verify the security-sensitive paths.”
 5. The agent should load only the matching skills and at most three knowledge documents.
@@ -579,14 +579,14 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 
 | Command | Purpose |
 |---|---|
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 install --minimal` | Minimal install. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 install --full` | Full install. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 status` | Installed version, paths, skills, upstreams, update state. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 update` | Daily cached update check. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 update --force` | Ignore the cache. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 profiles` | List profiles and skill counts. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 config autoUpdate.self false` | Disable self-update. |
-| `npx --yes github:geadalfa/AllForOne#v0.3.1 uninstall` | Remove the plugin registration. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 install --minimal` | Minimal install. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 install --full` | Full install. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 status` | Installed version, paths, skills, upstreams, update state. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 update` | Daily cached update check. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 update --force` | Ignore the cache. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 profiles` | List profiles and skill counts. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 config autoUpdate.self false` | Disable self-update. |
+| `npx --yes github:geadalfa/AllForOne#v0.4.0 uninstall` | Remove the plugin registration. |
 
 ## Repository layout
 
@@ -633,7 +633,7 @@ npm run pack:claude
 ## Uninstall
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.3.1 uninstall
+npx --yes github:geadalfa/AllForOne#v0.4.0 uninstall
 ```
 
 Add `--purge --yes` to also remove the local state directory, including portable memory and upstream clones. Restart Qoder afterward.
