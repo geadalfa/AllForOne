@@ -55,7 +55,10 @@
       "reverse-engineer-anything",
       "github-release-sync",
       "cli-hub-meta-skill",
-      "qoder-orchestra"
+      "qoder-orchestra",
+      "grilling",
+      "codebase-deepening",
+      "writing-for-agents"
     ],
     "frontend": [
       "anti-slop-ui-design",
@@ -98,7 +101,8 @@
       "humanizer-id-surat-dinas",
       "humanizer-id-teknis-it",
       "humanizer-id-terjemahan-lokalisasi",
-      "humanizer-id-wacana-retorika"
+      "humanizer-id-wacana-retorika",
+      "writing-for-agents"
     ],
     "research": [
       "app-opportunity-lab",
@@ -107,7 +111,9 @@
       "reverse-engineer-anything",
       "flashmind-persistent-memory",
       "ghidra-headless-analysis",
-      "socratic-tutor"
+      "socratic-tutor",
+      "grilling",
+      "writing-for-agents"
     ],
     "automation": [
       "automated-game-modding",

@@ -12,10 +12,10 @@
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Qoder-plugin-27BD51?style=flat-square" alt="Qoder plugin"></a>
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?style=flat-square" alt="Claude Code plugin"></a>
   <img src="https://img.shields.io/badge/version-0.3.1-6b7280?style=flat-square" alt="Version 0.3.1">
-  <img src="https://img.shields.io/badge/skills-86-7c3aed?style=flat-square" alt="86 skills">
+  <img src="https://img.shields.io/badge/skills-89-7c3aed?style=flat-square" alt="89 skills">
   <img src="https://img.shields.io/badge/knowledge-46-0ea5e9?style=flat-square" alt="46 knowledge documents">
   <img src="https://img.shields.io/badge/MCP-server-f59e0b?style=flat-square" alt="Built-in MCP server">
-  <img src="https://img.shields.io/badge/upstreams-36-ef4444?style=flat-square" alt="36 upstream repositories">
+  <img src="https://img.shields.io/badge/upstreams-37-ef4444?style=flat-square" alt="37 upstream repositories">
   <img src="https://img.shields.io/badge/license-Noncommercial-f59e0b?style=flat-square" alt="PolyForm Noncommercial 1.0.0">
   <img src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 18+">
 </p>
@@ -41,12 +41,12 @@
 
 ### Claude Code and Claude Desktop
 
-Use the Claude marketplace. Full covers the 86 skills and 46 knowledge documents in the [AllForOne inventory](#what-you-get); Minimal is generated from the same inventory and carries a curated quarter of it. No hand-maintained count exists to drift.
+Use the Claude marketplace. Full covers the 89 skills and 46 knowledge documents in the [AllForOne inventory](#what-you-get); Minimal is generated from the same inventory and carries a curated quarter of it. No hand-maintained count exists to drift.
 
 | Edition | Skills | AllForOne guides | Includes |
 |---|---:|---:|---|
-| **AllForOne Claude Minimal** | 23 | 12 | A quarter of the inventory, the reference library, the five commands, the local MCP server, and portable memory. |
-| **AllForOne Claude Full** | 86 | 46 | Complete skill inventory, the indexed knowledge library, all deterministic tools, the local MCP server, and portable memory. |
+| **AllForOne Claude Minimal** | 24 | 12 | A quarter of the inventory, the reference library, the five commands, the local MCP server, and portable memory. |
+| **AllForOne Claude Full** | 89 | 46 | Complete skill inventory, the indexed knowledge library, all deterministic tools, the local MCP server, and portable memory. |
 
 ```sh
 claude plugin marketplace add geadalfa/AllForOne
@@ -66,12 +66,12 @@ Verify with `claude plugin list`, then run `/reload-plugins` or start a new sess
 
 ### Codex and ChatGPT desktop
 
-Choose one edition. Full covers the 86 skills and 46 knowledge documents in the [AllForOne inventory](#what-you-get), with Codex paths and workflows for the local tools and memory. Minimal is generated from the same inventory and carries a curated quarter of it.
+Choose one edition. Full covers the 89 skills and 46 knowledge documents in the [AllForOne inventory](#what-you-get), with Codex paths and workflows for the local tools and memory. Minimal is generated from the same inventory and carries a curated quarter of it.
 
 | Edition | Skills | AllForOne guides | Includes |
 |---|---:|---:|---|
-| **AllForOne Minimal** | 23 | 12 | A quarter of the inventory: engineering, exact output, technical writing, software QA, security research, and a reference library. |
-| **AllForOne Full** | 86 | 46 | Complete skill inventory, the indexed knowledge library, local helper scripts, and Codex-local memory. |
+| **AllForOne Minimal** | 24 | 12 | A quarter of the inventory: engineering, exact output, technical writing, software QA, security research, and a reference library. |
+| **AllForOne Full** | 89 | 46 | Complete skill inventory, the indexed knowledge library, local helper scripts, and Codex-local memory. |
 
 Both editions load skills from the installed plugin. Individual workflows may require Python, Node.js, a supported operating system, or an authorized external CLI or MCP connection. Minimal includes a quarter of the deterministic tools; Full includes all of them. The marketplace pattern comes from [anti-slop](https://github.com/miqdadbadjuber/anti-slop/blob/7f6a03df2931c12cb244dc4ab14ee4866b0ac2ba/README.md#codex---plugin).
 
@@ -137,7 +137,7 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 
 | Component | Count | What it does |
 |---|---:|---|
-| Skills | 86 | Routed workflows for engineering, security, finance, writing, research, UI, documents, gaming, automation, and LLM work. |
+| Skills | 89 | Routed workflows for engineering, security, finance, writing, research, UI, documents, gaming, automation, and LLM work. |
 | Knowledge documents | 46 | Public reference material loaded one to three files at a time, never all at once. |
 | Deterministic tools | 16 | Token-efficient reads, web capture, document conversion, finance math, spec tracking, display analysis, n8n automation, DLSS MFG setup, and more. |
 | MCP server | 1 | `allforone` stdio server with status, knowledge search, skill listing, memory search/add, update check, and policy tools. |
@@ -145,7 +145,7 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 | Commands | 5 | `/allforone-install`, `/allforone-status`, `/allforone-update`, `/allforone-knowledge`, `/allforone-memory`. |
 | Hooks | SessionStart | Injects a compact bootstrap and starts the daily update check in the background. |
 | Client editions | 4 | Qoder plugin, Claude Code Minimal and Full, Codex Minimal and Full. ChatGPT web ships as its own ZIP. |
-| Upstream packs | 36 | Selected by profile. The defensive review guide is bundled locally. |
+| Upstream packs | 37 | Selected by profile. The defensive review guide is bundled locally. |
 
 ## Minimal vs Full
 
@@ -159,7 +159,7 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 | MCP server | Yes | Yes |
 | Local memory scaffold | Yes | Yes |
 | Claude edition | Same quarter | Same 100% |
-| Upstream repositories | Matching profiles only | All 36 |
+| Upstream repositories | Matching profiles only | All 37 |
 | Install time | Short | Longer; clones every tracked repository |
 
 `profiles.json` stores `minimalShare: 0.25`. The installer computes `ceil(25%)` of the live skill, knowledge, and tool inventory, then fills from the curated core lists. Add a new skill, document, tool, or upstream and the Minimal edition grows with it on the next build; no hand-maintained count exists to drift.
@@ -302,6 +302,7 @@ Manual Qoder import:
 | [Jane Street agent_skills](https://github.com/janestreet/agent_skills) | MIT | Research profile; the `socratic-tutor` skill is vendored with attribution, the clone is for update tracking. |
 | [Better Harness](https://github.com/QoderAI/better-harness) | MIT | Engineering profile; reference clone. Qoder Desktop ships a built-in entry point and the standalone CLI is installed from npm. |
 | [Qoderian](https://github.com/QoderAI/Qoderian) | MIT (portions derived from Claudian) | Documents and research profiles; reference clone. The Obsidian plugin is installed by the user from Obsidian's community list or a GitHub release. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Engineering, writing, and research profiles; three skills adapted with attribution (`grilling`, `codebase-deepening`, `writing-for-agents`), upstream tracked. |
 
 | [roblox-brain](https://github.com/TabooHarmony/roblox-brain) | MIT | Gaming profile; optional local skill pack, upstream tracked. |
 | [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) | MIT | Gaming profile; version-stamped Roblox and Luau skill. |
@@ -326,7 +327,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 <!-- INVENTORY:START -->
 
 <details>
-<summary><b>Skills (86)</b> — click to expand</summary>
+<summary><b>Skills (89)</b> — click to expand</summary>
 
 | Skill | What it does |
 |---|---|
@@ -353,6 +354,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `bailian-web-search` | 阿里云百炼联网搜索（web search）入口：为联网搜索 / 网页搜索 / 查最新资讯做路径分发。 `bl search web` 默认走 model 模式（Chat Completions enable_search），任何连接身份 （含 Token Plan）均可用；仅当用户明确要 WebSearch MCP 服务或 pages 列表时用 `--mode mcp`（仅普通 DashScope API Key）；MCP 鉴权失败、未开通或传输失败时… |
 | `bughunter-defensive-review` | Trace trust boundaries in source, interpret scanner evidence, and recommend a targeted fix and regression test. |
 | `cli-hub-meta-skill` | Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more. |
+| `codebase-deepening` | Survey a codebase for shallow modules and deepening opportunities, present candidates in one HTML report, then grill through the chosen refactor before touching code. |
 | `corporate-diplomacy-and-career-acceleration` | Transform raw technical updates, bad mood or frustration, escalations, performance reports, and upward communications into tactful, executive-grade corporate language (BLUF, 1-3-1 escalation, blameless post-mortem, XYZ… |
 | `data-quality-checker` | Validate data quality in market analysis documents and blog articles before publication. Use when checking for price scale inconsistencies (ETF vs futures), instrument notation errors, date/day-of-week mismatches, allocation… |
 | `display-color-calibration` | Audit, calibrate, and optimize computer monitor hardware and color accuracy via DDC/CI VESA MCCS, EDID chromaticity parsing, CIEDE2000 ΔE calculation, gamut clamping (sRGB/DCI-P3), and GPU signal integrity. |
@@ -366,6 +368,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `futures-position-sizer` | Calculate contract-based futures position sizes from a direction, entry, and stop-loss, using verified per-symbol contract specs (multiplier, tick size, tick value). Use when the user asks how many futures contracts to trade… |
 | `ghidra-headless-analysis` | Install Ghidra and run authorized, repeatable headless analysis on local binaries: project setup, post-scripts, PyGhidra, and evidence exports. |
 | `github-release-sync` | Use when publishing a GitHub release for a desktop or CLI app. Rebuilds the app, uploads the installer, portable archive, and SHA256SUMS to the matching GitHub release, then verifies every asset URL. |
+| `grilling` | Interview the user in rounds over a design tree until every branch is resolved. Numbered questions, recommended answers, facts looked up by the agent, decisions left to the user. |
 | `holistic-financial-advisor` | Institutional-grade personal finance, wealth accumulation, cashflow defense, income scaling, and portfolio advisory skill. Enforces the 4-stage Financial Waterfall, zero-raw-math execution via financial_calculator.py, Socratic… |
 | `human-technical-writing` | Write human-grade technical documentation, in-app UX microcopy, PR reviews, and developer communication without AI slop. Enforces Google/Apple/Microsoft style guides, bans sycophancy and statistical AI clichés, and applies… |
 | `humanizer-id` | Use when editing Indonesian prose. Preserves meaning while removing translationese, light verbs, formulaic rhetoric, and weak sentence rhythm. |
@@ -415,6 +418,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `verify-before-done` | Use before claiming any coding task is finished, fixed, working, or passing — after editing code, changing config, adding dependencies, or fixing a bug. Forces running builds/tests/linters and reading the real output instead of… |
 | `weekly-performance-digest` | Generate a weekly performance summary from closed trader-memory-core theses — win rate, expectancy, profit factor, R-multiple, MAE/MFE, and win/loss pattern analysis by source skill, exit reason, thesis type, sector, and… |
 | `windows-gaming-optimizer` | Optimize heavy Windows games (RDR2, Space Marine 2, Warhammer 3, Witcher 3, etc.) for high visual fidelity without PC thermal exhaustion, enforcing the user's zero-nausea anti-motion-sickness ergonomics (FOV 90-105°, Motion Blur… |
+| `writing-for-agents` | Write or edit documents agents consume: context pointers, context versus cognitive load, progressive disclosure, completion criteria, leading words, negation, and pruning. |
 | `zero-regression-refactoring` | Safely execute architectural and code refactoring across polyglot codebases (Go, PHP, Python, Swift, React Native, Java, Kotlin) using the 4 Quality Gates: Call-Graph Blast Radius Mapping, Characterization/Golden Master Testing… |
 
 </details>
@@ -519,7 +523,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `.claude-plugin/marketplace.json` | Claude Code and Claude Desktop marketplace with the Minimal and Full Claude editions. |
 | `.agents/plugins/marketplace.json` | AllForOne marketplace with Minimal and Full editions for ChatGPT desktop and Codex CLI. |
 | `plugins/claude-minimal` + `plugins/claude-full` | Generated Claude editions. Each has its own `.claude-plugin/plugin.json`, commands, hooks, `.mcp.json`, and a Node runtime under `runtime/`; no top-level `bin/`, so Claude chat and Cowork accept the upload. |
-| `plugins/minimal` + `plugins/full` | Generated Codex editions. Full contains 83 skills, 43 indexed documents, and local helper files; Minimal contains a generated quarter plus a reference library. |
+| `plugins/minimal` + `plugins/full` | Generated Codex editions. Full contains 89 skills, 46 indexed documents, and local helper files; Minimal contains a generated quarter plus a reference library. |
 | `integrations/claude/` | Claude adaptations: five commands, the session bootstrap, and a Desktop MCP configuration template. |
 | `integrations/codex/` | Codex adaptations for shared skills, knowledge, and the local memory helper. |
 | `integrations/chatgpt/` | Workbench instructions used to build the ChatGPT web ZIP. |
@@ -527,7 +531,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `commands/ (5)` | User commands: install, status, update, knowledge, and memory. |
 | `hooks/hooks.json` | SessionStart bootstrap plus the daily cached update check. |
 | `profiles.json` | Core set plus 12 profiles: engineering, frontend, security, finance, writing, research, automation, gaming, documents, creative, llm, data. |
-| `upstreams/registry.json` | Registry of 36 tracked third-party repositories and their install mode. |
+| `upstreams/registry.json` | Registry of 37 tracked third-party repositories and their install mode. |
 | `lib/ + bin/` | Installer, updater, Qoder registration, state, memory, and CLI entry point. |
 | `scripts/` | Validate the manifest and assets, run the privacy scan, and build the release ZIP. |
 | `tests/` | Installer, updater, manifest, MCP, hook, and release-pack tests. |
@@ -574,13 +578,13 @@ AllForOne/
 ├── .mcp.json                     built-in MCP server declaration
 ├── hooks/hooks.json              SessionStart bootstrap
 ├── commands/                     five user-invocable commands
-├── skills/                       86 skills, one folder per skill
+├── skills/                       89 skills, one folder per skill
 ├── knowledge/                    46 public knowledge documents and INDEX.md
 ├── tools/                        16 deterministic helpers
 ├── memory/                       empty local-memory templates
 ├── lib/                          installer, updater, Qoder registration, Claude payload
 ├── bin/                          CLI and MCP server
-├── upstreams/registry.json       36 tracked third-party repositories
+├── upstreams/registry.json       37 tracked third-party repositories
 ├── profiles.json                 core, minimalShare, profiles, and knowledge/tool mapping
 ├── plugins/                      Generated Claude and Codex Minimal and Full editions
 ├── integrations/                 Claude and Codex adaptations plus ChatGPT Workbench source

@@ -14,6 +14,7 @@ AllForOne's original code and prose are licensed under the PolyForm Noncommercia
 | `socratic-tutor` | MIT | Copyright (c) 2026 Jane Street Group, LLC. See `skills/socratic-tutor/LICENSE.md` and `licenses/janestreet-agent-skills-LICENSE.txt`. |
 | `humanizer-id` and 14 sub-skills | MIT | Copyright (c) 2026 Hafizh Muzani. See `skills/humanizer-id/LICENSE` and `licenses/humanizer-id-LICENSE.txt`. |
 | `reality-check` | MIT | Copyright (c) Microsoft Corporation. See `licenses/reality-check-LICENSE.txt`. |
+| `grilling`, `codebase-deepening`, `writing-for-agents` (adapted) | MIT | Copyright (c) 2026 Matt Pocock. See `licenses/mattpocock-skills-LICENSE.txt`. |
 
 The defensive security subset is included for static review. Offensive-only classes and any material requiring a live target are not included.
 
@@ -46,6 +47,7 @@ These are cloned into the AllForOne state directory when the matching profile or
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | MIT | Upstream tracking for the vendored `socratic-tutor` skill. See `licenses/janestreet-agent-skills-LICENSE.txt`. |
 | [QoderAI/better-harness](https://github.com/QoderAI/better-harness) | MIT | Reference clone only. Qoder Desktop bundles an entry point; the standalone CLI is the npm package `@qoder-ai/better-harness`, not redistributed here. |
 | [QoderAI/Qoderian](https://github.com/QoderAI/Qoderian) | MIT (portions derived from Claudian, MIT) | Reference clone only. The Obsidian plugin is installed by the user from Obsidian's community list or a GitHub release, not redistributed here. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Upstream tracking for three adapted skills (`grilling`, `codebase-deepening`, `writing-for-agents`). See `licenses/mattpocock-skills-LICENSE.txt`. |
 
 ## Roblox upstreams
 

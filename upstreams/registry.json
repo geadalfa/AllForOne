@@ -442,6 +442,19 @@
         "type": "reference",
         "note": "Install with winget, Aftman, or the official release. Put Rojo.rbxm in the Studio Plugins folder and keep the project as the source of truth."
       }
+    },
+    {
+      "id": "mattpocock-skills",
+      "repo": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": ["engineering", "writing", "research"],
+      "description": "Engineering and productivity skills: design-tree grilling, deep-module codebase surveys, and agent-document writing discipline. Three skills are adapted with attribution.",
+      "vendored": true,
+      "install": {
+        "type": "reference",
+        "note": "The adapted skills ship with AllForOne; the clone is for upstream tracking and licensing."
+      }
     }
   ]
 }
