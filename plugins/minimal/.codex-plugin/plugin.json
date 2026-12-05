@@ -1,7 +1,7 @@
 {
   "name": "allforone-minimal",
   "version": "0.3.1",
-  "description": "A curated quarter of the Full inventory: engineering, writing, QA, and security research.",
+  "description": "A curated quarter of the Full inventory: engineering, design, writing, QA, and security research.",
   "author": {
     "name": "AllForOne Contributors"
   },
@@ -10,7 +10,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "AllForOne Minimal",
-    "shortDescription": "A curated quarter of the Full inventory: engineering, writing, QA, and security research.",
+    "shortDescription": "A curated quarter of the Full inventory: engineering, design, writing, QA, and security research.",
     "developerName": "AllForOne Contributors",
     "category": "Productivity",
     "defaultPrompt": [

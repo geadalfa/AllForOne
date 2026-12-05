@@ -18,7 +18,9 @@
     "agent-asset-hygiene",
     "repo-architecture-mentor",
     "software-qa-and-ui-testing",
-    "zero-regression-refactoring"
+    "zero-regression-refactoring",
+    "diagram-design",
+    "design-md-library"
   ],
   "coreKnowledge": [
     "anti_vibe_coding_engineering_protocol.md",
@@ -30,7 +32,9 @@
     "knowledge_ingestion_automation.md",
     "agents_md_open_standard_specification.md",
     "ghidra_software_reverse_engineering.md",
-    "n8n_workflow_automation.md"
+    "n8n_workflow_automation.md",
+    "diagram_design_editorial_svg.md",
+    "awesome_design_md_library.md"
   ],
   "coreTools": [
     "fetch_web.py",
@@ -58,16 +62,22 @@
       "qoder-orchestra",
       "grilling",
       "codebase-deepening",
-      "writing-for-agents"
+      "writing-for-agents",
+      "diagram-design",
+      "openworker-harness-builder",
+      "qm-team-agent-harness"
     ],
     "frontend": [
       "anti-slop-ui-design",
       "display-color-calibration",
-      "document-ocr-and-conversion"
+      "document-ocr-and-conversion",
+      "design-md-library",
+      "openui-generative-ui"
     ],
     "security": [
       "bughunter-defensive-review",
-      "ghidra-headless-analysis"
+      "ghidra-headless-analysis",
+      "infisical-secrets"
     ],
     "finance": [
       "financial-etf-advisory",
@@ -124,7 +134,9 @@
       "github-release-sync",
       "cli-hub-meta-skill",
       "autoclip",
-      "n8n-workflow-automation"
+      "n8n-workflow-automation",
+      "openworker-harness-builder",
+      "qm-team-agent-harness"
     ],
     "gaming": [
       "mfg-unlock-installer",
@@ -136,7 +148,8 @@
     ],
     "documents": [
       "document-ocr-and-conversion",
-      "macos-dmg-builder"
+      "macos-dmg-builder",
+      "diagram-design"
     ],
     "creative": [
       "bailian-cli",
@@ -152,7 +165,9 @@
       "bailian-sandbox",
       "bailian-train-deploy",
       "cli-hub-meta-skill",
-      "autoclip"
+      "autoclip",
+      "openui-generative-ui",
+      "design-md-library"
     ],
     "llm": [
       "llm-weight-ablation-and-steering",
@@ -168,18 +183,23 @@
       "polyglot_architecture_and_graph_code_intelligence.md",
       "pagesource_web_resource_capture.md",
       "microsoft_reality_check_smart_tool_analysis.md",
-      "qoder_harness_integration_and_privacy_gate.md"
+      "qoder_harness_integration_and_privacy_gate.md",
+      "openworker_harness_desktop.md",
+      "qm_multiplayer_agent_harness.md"
     ],
     "frontend": [
       "ui_ux_anti_slop_design_engineering.md",
       "ui_ux_pro_max_skill_analysis.md",
       "cross_platform_uiux_qa_security_playbook.md",
-      "anti_slop_rules_and_qoder_support.md"
+      "anti_slop_rules_and_qoder_support.md",
+      "openui_generative_ui.md",
+      "awesome_design_md_library.md"
     ],
     "security": [
       "cross_platform_uiux_qa_security_playbook.md",
       "ghidra_software_reverse_engineering.md",
-      "qoder_harness_integration_and_privacy_gate.md"
+      "qoder_harness_integration_and_privacy_gate.md",
+      "infisical_secrets_platform.md"
     ],
     "finance": [
       "finance_economics_macro_micro_map.md",
@@ -214,10 +234,14 @@
     "documents": [
       "high_precision_ocr_and_document_conversion.md",
       "macos_native_dmg_app_development.md",
-      "windows_desktop_app_engineering.md"
+      "windows_desktop_app_engineering.md",
+      "diagram_design_editorial_svg.md"
     ],
     "creative": [
-      "ui_ux_anti_slop_design_engineering.md"
+      "ui_ux_anti_slop_design_engineering.md",
+      "openui_generative_ui.md",
+      "awesome_design_md_library.md",
+      "diagram_design_editorial_svg.md"
     ],
     "llm": [
       "gbrain_agent_brain_patterns.md"

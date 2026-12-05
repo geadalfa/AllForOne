@@ -7,7 +7,10 @@
       "repo": "https://github.com/miqdadbadjuber/anti-slop.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["frontend", "creative"],
+      "profiles": [
+        "frontend",
+        "creative"
+      ],
       "description": "Rules and six skills that remove generic AI UI, copy, and code.",
       "install": {
         "type": "qoder-plugin",
@@ -19,7 +22,10 @@
       "repo": "https://github.com/andycungkrinx91/konoha.git",
       "branch": "master",
       "license": "Apache-2.0",
-      "profiles": ["engineering", "automation"],
+      "profiles": [
+        "engineering",
+        "automation"
+      ],
       "description": "Bounded-tool MCP server with specialist agents, skill retrieval, and QA loops.",
       "requires": "Node.js 24+ for node:sqlite",
       "install": {
@@ -35,7 +41,10 @@
       "repo": "https://github.com/tradermonty/claude-trading-skills.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["finance", "data"],
+      "profiles": [
+        "finance",
+        "data"
+      ],
       "description": "Keyless trading analysis, sizing, risk gates, and review skills.",
       "vendored": true,
       "install": {
@@ -48,7 +57,9 @@
       "repo": "https://github.com/elementalsouls/Claude-BugHunter.git",
       "branch": "main",
       "license": "MIT (code) / CC BY 4.0 (prose)",
-      "profiles": ["security"],
+      "profiles": [
+        "security"
+      ],
       "description": "Defensive security review corpus. AllForOne ships only the static defensive subset.",
       "vendored": true,
       "install": {
@@ -61,7 +72,10 @@
       "repo": "https://github.com/garrytan/gbrain.git",
       "branch": "master",
       "license": "MIT",
-      "profiles": ["research", "llm"],
+      "profiles": [
+        "research",
+        "llm"
+      ],
       "description": "Agent brain conventions and asset-hygiene patterns.",
       "install": {
         "type": "reference",
@@ -73,7 +87,9 @@
       "repo": "https://github.com/apissaj/humanizer-id.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["writing"],
+      "profiles": [
+        "writing"
+      ],
       "description": "Indonesian human-writing rules across academic, business, legal, and technical registers.",
       "vendored": true,
       "install": {
@@ -86,7 +102,10 @@
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["frontend", "creative"],
+      "profiles": [
+        "frontend",
+        "creative"
+      ],
       "description": "UI/UX design intelligence with palettes, type pairings, charts, and stack guidance.",
       "install": {
         "type": "reference",
@@ -98,7 +117,10 @@
       "repo": "https://github.com/microsoft/amplifier-smart-tool-reality-check.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["engineering", "research"],
+      "profiles": [
+        "engineering",
+        "research"
+      ],
       "description": "Evidence-first app verification: check behavior as a real user and return evidence for every finding.",
       "vendored": true,
       "install": {
@@ -111,7 +133,9 @@
       "repo": "https://github.com/obra/superpowers.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["engineering"],
+      "profiles": [
+        "engineering"
+      ],
       "description": "Core workflow skills: TDD, debugging, planning, review, and verification.",
       "install": {
         "type": "reference",
@@ -123,7 +147,9 @@
       "repo": "https://github.com/homeassistant-ai/ha-mcp.git",
       "branch": "master",
       "license": "MIT",
-      "profiles": ["automation"],
+      "profiles": [
+        "automation"
+      ],
       "description": "Home Assistant MCP server, staged for users who already run Home Assistant.",
       "install": {
         "type": "reference",
@@ -135,7 +161,9 @@
       "repo": "https://github.com/google-research/paper-orchestra.git",
       "branch": "main",
       "license": "Apache-2.0",
-      "profiles": ["research"],
+      "profiles": [
+        "research"
+      ],
       "description": "Multi-agent research-writing pipeline patterns and evaluation harness.",
       "install": {
         "type": "reference",
@@ -147,7 +175,9 @@
       "repo": "https://github.com/ruvnet/RuView.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["research"],
+      "profiles": [
+        "research"
+      ],
       "description": "WiFi CSI sensing notes and simulation setup.",
       "install": {
         "type": "reference",
@@ -159,7 +189,10 @@
       "repo": "https://github.com/mavismmg/MFGAdaUnlock-RenoDx.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["automation", "gaming"],
+      "profiles": [
+        "automation",
+        "gaming"
+      ],
       "description": "ReShade add-on that unlocks 3x–6x DLSS-G on RTX 40/50, an experimental RTX 20/30 DLSS-G path, and XeMFG 2x–6x.",
       "install": {
         "type": "reference",
@@ -171,7 +204,10 @@
       "repo": "https://github.com/ShyVortex/dlss-unlocked.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["automation", "gaming"],
+      "profiles": [
+        "automation",
+        "gaming"
+      ],
       "description": "OptiScaler-based pack with native dlssg_sm86 MFG on RTX 20/30, RTX 40 unlock up to 6x, Streamline, and DLSS-NR.",
       "install": {
         "type": "reference",
@@ -183,7 +219,11 @@
       "repo": "https://github.com/HKUDS/CLI-Anything.git",
       "branch": "main",
       "license": "Apache-2.0",
-      "profiles": ["engineering", "automation", "creative"],
+      "profiles": [
+        "engineering",
+        "automation",
+        "creative"
+      ],
       "description": "Agent-native CLI registry and harness generator; CLI-Hub installs cli-anything-<name> packages for desktop software.",
       "install": {
         "type": "reference",
@@ -195,7 +235,10 @@
       "repo": "https://github.com/toeverything/AFFiNE.git",
       "branch": "canary",
       "license": "MIT (core; backend and native directories have separate licenses)",
-      "profiles": ["research", "documents"],
+      "profiles": [
+        "research",
+        "documents"
+      ],
       "description": "Local-first Notion and Miro alternative built on BlockSuite, OctoBase, and y-octo CRDT.",
       "install": {
         "type": "reference",
@@ -207,7 +250,11 @@
       "repo": "https://github.com/mjmirza/app-store-compliance.git",
       "branch": "main",
       "license": "LicenseRef-OpenRoots-ORA-2.3",
-      "profiles": ["engineering", "security", "documents"],
+      "profiles": [
+        "engineering",
+        "security",
+        "documents"
+      ],
       "description": "Apple App Store and Google Play pre-submission guard, rejection taxonomy, metadata audit, and regulatory deadline register.",
       "install": {
         "type": "reference",
@@ -219,7 +266,10 @@
       "repo": "https://github.com/zhouxiaoka/autoclip.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["creative", "automation"],
+      "profiles": [
+        "creative",
+        "automation"
+      ],
       "description": "Local AI video clipping: one link or long video into platform clips, covers, copy, and publish kits.",
       "install": {
         "type": "reference",
@@ -231,7 +281,10 @@
       "repo": "https://github.com/NationalSecurityAgency/ghidra.git",
       "branch": "master",
       "license": "Apache-2.0",
-      "profiles": ["security", "research"],
+      "profiles": [
+        "security",
+        "research"
+      ],
       "description": "NSA software reverse engineering framework: disassembly, decompilation, graphing, scripting, and headless batch analysis.",
       "install": {
         "type": "reference",
@@ -243,7 +296,9 @@
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "license": "Sustainable Use License (fair-code; source-available)",
-      "profiles": ["automation"],
+      "profiles": [
+        "automation"
+      ],
       "description": "Fair-code workflow automation platform with AI-agent capabilities, a visual canvas, 1,500+ integrations, and MCP client/server nodes.",
       "install": {
         "type": "reference",
@@ -255,7 +310,9 @@
       "repo": "https://github.com/janestreet/agent_skills.git",
       "branch": "master",
       "license": "MIT",
-      "profiles": ["research"],
+      "profiles": [
+        "research"
+      ],
       "description": "Jane Street agent skills. The socratic-tutor skill runs a strict diagnostic, leveled tutoring loop, spaced review, and final assessment.",
       "vendored": true,
       "install": {
@@ -268,7 +325,9 @@
       "repo": "https://github.com/QoderAI/better-harness.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["engineering"],
+      "profiles": [
+        "engineering"
+      ],
       "description": "Agent Work Loop review workflow with evidence-bound findings, scoped repair, and a CLI for coding-agent delivery.",
       "install": {
         "type": "reference",
@@ -280,7 +339,10 @@
       "repo": "https://github.com/QoderAI/Qoderian.git",
       "branch": "main",
       "license": "MIT (portions derived from Claudian, MIT)",
-      "profiles": ["documents", "research"],
+      "profiles": [
+        "documents",
+        "research"
+      ],
       "description": "Obsidian plugin that embeds qodercli in a vault, sharing the project's commands, skills, subagents, hooks, and MCP servers.",
       "install": {
         "type": "reference",
@@ -292,7 +354,9 @@
       "repo": "https://github.com/TabooHarmony/roblox-brain.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Curated Roblox knowledge skills for coding agents, benchmarked on real Roblox tasks and organized into core, design, gameplay, and tools libraries.",
       "install": {
         "type": "reference",
@@ -304,7 +368,9 @@
       "repo": "https://github.com/MSayib/roblox-dev-skill.git",
       "branch": "master",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Version-stamped Roblox and Luau expert skill covering engine APIs, architecture, anti-exploit security, and Studio MCP workflows.",
       "install": {
         "type": "reference",
@@ -316,7 +382,9 @@
       "repo": "https://github.com/EL4CTEO/roblox-skills.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Twenty-three Roblox agent skills with CI-checked Luau examples, covering architecture, networking, security, data, monetization, UI, performance, testing, and Studio MCP.",
       "install": {
         "type": "reference",
@@ -328,7 +396,9 @@
       "repo": "https://github.com/AshExplained/roblox-skills.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Forty Roblox lifecycle skills from idea and Luau architecture through monetization, retention, live operations, security, and release.",
       "install": {
         "type": "reference",
@@ -340,7 +410,9 @@
       "repo": "https://github.com/Valentindghjg/roblox-game-template.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Roblox project template with an agent pipeline for planning, implementation, playtest, and review, plus Blender art and CI skills.",
       "install": {
         "type": "reference",
@@ -352,7 +424,9 @@
       "repo": "https://github.com/RoDesignerAI/roblox-skills.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Roblox production skills for game UI, effects, Blender export, store art, character and combat systems, launch, and release automation.",
       "install": {
         "type": "reference",
@@ -364,7 +438,9 @@
       "repo": "https://github.com/KanzeroG/rojo-roblox-skill.git",
       "branch": "main",
       "license": "Do Whatever, Honestly (v1)",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "A focused skill for structured Rojo projects: filesystem layout, Wally packages, Knit services and controllers, ProfileService data, and Studio MCP workflows.",
       "install": {
         "type": "reference",
@@ -376,7 +452,9 @@
       "repo": "https://github.com/MarkRuiz00/RbxUiStudio.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Roblox UI skill and Figma-style editor with an MCP server and Studio plugin for building real Roblox Instances from a JSON tree.",
       "install": {
         "type": "reference",
@@ -388,7 +466,9 @@
       "repo": "https://github.com/ifBars/blender-agent-studio.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Blender agent skills and a local MCP workflow for modeling, procedural geometry, characters, animation, validation, rendering, and simulation.",
       "install": {
         "type": "reference",
@@ -400,7 +480,9 @@
       "repo": "https://github.com/greedychipmunk/agent-skills.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Portable agent skill library with a Roblox game development entry point among its DevOps, observability, and framework skills.",
       "install": {
         "type": "reference",
@@ -412,7 +494,9 @@
       "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git",
       "branch": "main",
       "license": "Apache-2.0",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Seventy-nine cross-engine game development skills and a router, with Roblox coverage for Luau, data stores, UI, networking, characters, physics, studio workflow, and simulator economy.",
       "install": {
         "type": "reference",
@@ -424,7 +508,9 @@
       "repo": "https://github.com/Chrrxs/robloxstudio-mcp.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "MCP server and Studio plugin for Roblox runtime debugging, playtest control, screenshots and input, multiplayer testing, profilers, and per-peer server or client evaluation.",
       "install": {
         "type": "reference",
@@ -436,7 +522,9 @@
       "repo": "https://github.com/rojo-rbx/rojo.git",
       "branch": "master",
       "license": "MPL-2.0",
-      "profiles": ["gaming"],
+      "profiles": [
+        "gaming"
+      ],
       "description": "Filesystem sync and build tool that lets Roblox projects use professional version control and external tooling.",
       "install": {
         "type": "reference",
@@ -448,12 +536,107 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "license": "MIT",
-      "profiles": ["engineering", "writing", "research"],
+      "profiles": [
+        "engineering",
+        "writing",
+        "research"
+      ],
       "description": "Engineering and productivity skills: design-tree grilling, deep-module codebase surveys, and agent-document writing discipline. Three skills are adapted with attribution.",
       "vendored": true,
       "install": {
         "type": "reference",
         "note": "The adapted skills ship with AllForOne; the clone is for upstream tracking and licensing."
+      }
+    },
+    {
+      "id": "openui",
+      "repo": "https://github.com/thesysdev/openui.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "frontend",
+        "creative"
+      ],
+      "description": "Open standard and runtimes for streaming generative UI, with OpenUI Lang and framework bindings.",
+      "install": {
+        "type": "bundled",
+        "note": "Skill and knowledge are bundled. Upstream is tracked; do not clone the 489 MB monorepo."
+      }
+    },
+    {
+      "id": "openworker",
+      "repo": "https://github.com/andrewyng/openworker.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "engineering",
+        "automation"
+      ],
+      "description": "Desktop coworker and Harness SDK for governed agent apps with approvals, audit, and sandboxing.",
+      "install": {
+        "type": "bundled",
+        "note": "The openworker-harness-builder skill is vendored. The desktop app is installed by the user from the official download page."
+      }
+    },
+    {
+      "id": "infisical",
+      "repo": "https://github.com/Infisical/infisical.git",
+      "branch": "main",
+      "license": "MIT core; ee/ directories have a separate enterprise license",
+      "profiles": [
+        "security"
+      ],
+      "description": "Secrets, certificates, KMS, PAM, and AI agent access platform with a CLI and self-hosting.",
+      "install": {
+        "type": "bundled",
+        "note": "Reference and skill only. Never vendor ee/ code. The CLI is installed by the user."
+      }
+    },
+    {
+      "id": "awesome-design-md",
+      "repo": "https://github.com/VoltAgent/awesome-design-md.git",
+      "branch": "main",
+      "license": "MIT repository; DESIGN.md files use the getdesign.md License",
+      "profiles": [
+        "frontend",
+        "creative",
+        "writing"
+      ],
+      "description": "134 DESIGN.md analyses of public sites for agent-driven visual direction.",
+      "install": {
+        "type": "bundled",
+        "note": "Fetched per project by the design-md-library skill. The DESIGN.md files must not be republished publicly or used for model training."
+      }
+    },
+    {
+      "id": "diagram-design",
+      "repo": "https://github.com/cathrynlavery/diagram-design.git",
+      "branch": "main",
+      "license": "MIT with third-party asset licenses",
+      "profiles": [
+        "engineering",
+        "documents",
+        "research"
+      ],
+      "description": "54 editorial diagram types as self-contained HTML and SVG, with import and export support.",
+      "install": {
+        "type": "bundled",
+        "note": "The diagram-design skill is vendored with third-party notices. The upstream checkout is not cloned."
+      }
+    },
+    {
+      "id": "qm",
+      "repo": "https://github.com/yc-software/qm.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "engineering",
+        "automation"
+      ],
+      "description": "Multiplayer agent harness for teams with Slack and web surfaces, per-scope sandboxes, and self-hosted deployment.",
+      "install": {
+        "type": "bundled",
+        "note": "Deployment reference and skill. The qm CLI runs on demand with npm exec; no server is deployed by the installer."
       }
     }
   ]

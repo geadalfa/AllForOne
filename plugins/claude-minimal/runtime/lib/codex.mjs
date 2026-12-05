@@ -103,7 +103,7 @@ export function prepareCodexMarketplace(codexHome) {
     }
     writeJson(path.join(staging, '.codex-plugin', 'plugin.json'), {
       name: 'allforone', version: VERSION,
-      description: 'A quarter of AllForOne: engineering, writing, QA, and security research workflows.',
+      description: 'A quarter of AllForOne: engineering, design, writing, QA, and security research workflows.',
       skills: './skills/', interface: { displayName: 'AllForOne' }
     });
     // Concurrent or repeated installs of the same release share the finished directory.

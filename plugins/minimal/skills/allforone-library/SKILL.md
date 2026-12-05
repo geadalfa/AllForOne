@@ -9,8 +9,9 @@ Read the relevant reference beside this skill and check its assumptions against 
 
 - [affine_local_first_knowledge_base.md](references/affine_local_first_knowledge_base.md)
 - [agents_md_open_standard_specification.md](references/agents_md_open_standard_specification.md)
-- [anti_slop_rules_and_qoder_support.md](references/anti_slop_rules_and_qoder_support.md)
 - [anti_vibe_coding_engineering_protocol.md](references/anti_vibe_coding_engineering_protocol.md)
+- [awesome_design_md_library.md](references/awesome_design_md_library.md)
+- [diagram_design_editorial_svg.md](references/diagram_design_editorial_svg.md)
 - [disciplined_software_engineering_framework.md](references/disciplined_software_engineering_framework.md)
 - [ghidra_software_reverse_engineering.md](references/ghidra_software_reverse_engineering.md)
 - [human_writing_and_technical_prose.md](references/human_writing_and_technical_prose.md)

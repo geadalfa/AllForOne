@@ -16,7 +16,7 @@ const editions = [
     name: 'allforone-minimal',
     folder: 'minimal',
     displayName: 'AllForOne Minimal',
-    description: 'A curated quarter of the Full inventory: engineering, writing, QA, and security research.',
+    description: 'A curated quarter of the Full inventory: engineering, design, writing, QA, and security research.',
     write(destination) {
       return writeFullCodexSkills(destination, { ...minimal, includeLibrary: true });
     }

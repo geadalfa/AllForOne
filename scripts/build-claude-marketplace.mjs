@@ -16,7 +16,7 @@ const editions = [
     mode: 'minimal',
     displayName: 'AllForOne Claude Minimal',
     description:
-      'A curated quarter of the Full inventory for Claude Code: engineering, writing, QA, and security research, plus a reference library.',
+      'A curated quarter of the Full inventory for Claude Code: engineering, design, writing, QA, and security research, plus a reference library.',
     inventory: claudeInventory('minimal')
   },
   {

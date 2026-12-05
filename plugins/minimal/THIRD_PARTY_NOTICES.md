@@ -15,6 +15,8 @@ AllForOne's original code and prose are licensed under the PolyForm Noncommercia
 | `humanizer-id` and 14 sub-skills | MIT | Copyright (c) 2026 Hafizh Muzani. See `skills/humanizer-id/LICENSE` and `licenses/humanizer-id-LICENSE.txt`. |
 | `reality-check` | MIT | Copyright (c) Microsoft Corporation. See `licenses/reality-check-LICENSE.txt`. |
 | `grilling`, `codebase-deepening`, `writing-for-agents` (adapted) | MIT | Copyright (c) 2026 Matt Pocock. See `licenses/mattpocock-skills-LICENSE.txt`. |
+| `diagram-design` | MIT; bundled icons and fonts keep their own licenses | Copyright (c) Cathryn Lavery / LittleMight. See `licenses/diagram-design-LICENSE.txt` and `licenses/diagram-design-THIRD_PARTY_LICENSES.md`. |
+| `openworker-harness-builder` | MIT | Copyright (c) 2024 Andrew Ng. See `licenses/openworker-LICENSE.txt`. |
 
 The defensive security subset is included for static review. Offensive-only classes and any material requiring a live target are not included.
 
@@ -48,6 +50,19 @@ These are cloned into the AllForOne state directory when the matching profile or
 | [QoderAI/better-harness](https://github.com/QoderAI/better-harness) | MIT | Reference clone only. Qoder Desktop bundles an entry point; the standalone CLI is the npm package `@qoder-ai/better-harness`, not redistributed here. |
 | [QoderAI/Qoderian](https://github.com/QoderAI/Qoderian) | MIT (portions derived from Claudian, MIT) | Reference clone only. The Obsidian plugin is installed by the user from Obsidian's community list or a GitHub release, not redistributed here. |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Upstream tracking for three adapted skills (`grilling`, `codebase-deepening`, `writing-for-agents`). See `licenses/mattpocock-skills-LICENSE.txt`. |
+
+## Bundled references (not cloned)
+
+These repositories are registered for update tracking. Their skills or knowledge are bundled in AllForOne; the installer does not clone them.
+
+| Repository | License | Use |
+|---|---|---|
+| [thesysdev/openui](https://github.com/thesysdev/openui) | MIT | Knowledge and skill bundled; upstream is not cloned. |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | MIT | `openworker-harness-builder` vendored; desktop app installed by the user. |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | MIT core; `ee/` directories have a separate enterprise license | Reference and skill only; `ee/` code is never vendored. |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT repository; each DESIGN.md uses the getdesign.md License | Fetched per project by the user; the files are not republished or used for model training. |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT with third-party asset licenses | `diagram-design` vendored with the upstream third-party notices. |
+| [yc-software/qm](https://github.com/yc-software/qm) | MIT | Deployment reference and skill; the CLI runs on demand and no server is deployed. |
 
 ## Roblox upstreams
 

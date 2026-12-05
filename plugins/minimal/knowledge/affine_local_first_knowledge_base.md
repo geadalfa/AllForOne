@@ -1,8 +1,8 @@
 # AFFiNE: Local-First Knowledge Base and Whiteboard
 
-Source: toeverything/AFFiNE · MIT core with separate backend/native licenses · verified 2026-11-21
+Source: toeverything/AFFiNE · MIT core with separate backend/native licenses · verified 2026-12-05
 Repository: https://github.com/toeverything/AFFiNE · Product: https://affine.pro · Docs: https://docs.affine.pro
-Baseline: default branch `canary`, HEAD `a2dbbec72b57` (2026-11-20), release v2026.11.18-canary.905, TypeScript/Rust, about 458 MB checkout.
+Baseline: default branch `canary`, HEAD `c4f227a1d279` (2026-12-05); latest stable release v0.27.4 (2026-08-18); TypeScript/Rust, about 478 MB checkout.
 
 ## What it is
 
@@ -49,8 +49,9 @@ Read directly from the repository on 2026-11-21:
 - README confirms the Notion/Miro positioning, merged docs and whiteboard, local-first sync, AI features, and self-hosting.
 - Upstream acknowledgements list BlockSuite, y-octo, OctoBase, yjs, Electron, React, napi-rs, Jotai, async-call-rpc, and Vite.
 - The repository exposes Docker deployment assets, a Render button, and a Sealos deployment link.
-- Repository metrics at verification time: about 75.8k stars, 5.6k forks.
-- Default branch is `canary`; releases are canary-tagged snapshots.
+- Repository metrics at verification time: about 82.4k stars, 6.2k forks.
+- Default branch is `canary`; nightly builds are canary-tagged snapshots, and the latest stable release is v0.27.4 (2026-08-18).
+- Re-verified on 2026-12-05 at canary HEAD `c4f227a1d279`; the repository is still active and the license split is unchanged.
 
 No build or deployment was executed during verification.
 

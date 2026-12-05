@@ -84,6 +84,21 @@ Read this file first. Open only the one to three documents the task needs. All d
 | `roblox_asset_creation_pipeline.md` | You are producing or reviewing Roblox meshes, UI, audio, or store art. |
 | `roblox_agent_tooling_and_mcp.md` | You are connecting an agent to Roblox Studio or debugging MCP and Rojo automation. |
 
+## Upstream toolkits (ingested 2026-12-05)
+
+Six repositories were studied and routed into skills, knowledge, and upstream tracking. Two skills are vendored with MIT attribution; four capabilities are adapted. The Infisical checkout is reference-only and its `ee/` directories are never vendored. DESIGN.md files are fetched per project because they forbid public republication.
+
+| Document | Use when |
+|---|---|
+| `openui_generative_ui.md` | You are building streaming model-rendered UI with OpenUI Lang. |
+| `openworker_harness_desktop.md` | You are evaluating the OpenWorker desktop app or building with the Harness SDK. |
+| `infisical_secrets_platform.md` | You are managing secrets, scanning for leaks, or connecting an agent to Infisical. |
+| `awesome_design_md_library.md` | You need a licensed DESIGN.md direction file or must respect the getdesign.md license boundary. |
+| `diagram_design_editorial_svg.md` | You are creating or reviewing editorial diagrams as self-contained HTML and SVG. |
+| `qm_multiplayer_agent_harness.md` | You are deploying or evaluating QM for team-scoped agents and sandboxes. |
+
+The AFFiNE reference was refreshed to canary HEAD `c4f227a1d279` and stable release v0.27.4; the license split is unchanged.
+
 ## Privacy rule
 
 Nothing in this folder is a substitute for the user's private context. Do not add personal memory, employer data, internal endpoints, customer records, credentials, or private repository names to these documents. Run `privacy-publish-gate` before publishing any change.
