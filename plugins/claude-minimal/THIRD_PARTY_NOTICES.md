@@ -17,6 +17,7 @@ AllForOne's original code and prose are licensed under the PolyForm Noncommercia
 | `grilling`, `codebase-deepening`, `writing-for-agents` (adapted) | MIT | Copyright (c) 2026 Matt Pocock. See `licenses/mattpocock-skills-LICENSE.txt`. |
 | `diagram-design` | MIT; bundled icons and fonts keep their own licenses | Copyright (c) Cathryn Lavery / LittleMight. See `licenses/diagram-design-LICENSE.txt` and `licenses/diagram-design-THIRD_PARTY_LICENSES.md`. |
 | `openworker-harness-builder` | MIT | Copyright (c) 2024 Andrew Ng. See `licenses/openworker-LICENSE.txt`. |
+| `eling` and its references | Apache-2.0 | Copyright (c) 2026 withabdul. See `licenses/eling-LICENSE.txt` and `licenses/eling-NOTICE.txt`. |
 
 The defensive security subset is included for static review. Offensive-only classes and any material requiring a live target are not included.
 
@@ -63,6 +64,7 @@ These repositories are registered for update tracking. Their skills or knowledge
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT repository; each DESIGN.md uses the getdesign.md License | Fetched per project by the user; the files are not republished or used for model training. |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT with third-party asset licenses | `diagram-design` vendored with the upstream third-party notices. |
 | [yc-software/qm](https://github.com/yc-software/qm) | MIT | Deployment reference and skill; the CLI runs on demand and no server is deployed. |
+| [withabdul/eling](https://github.com/withabdul/eling) | Apache-2.0 | `eling` skill and knowledge vendored with attribution; the memory-engine CLI is installed by the user. |
 
 ## Roblox upstreams
 

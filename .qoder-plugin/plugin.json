@@ -1,8 +1,8 @@
 {
   "name": "allforone",
   "displayName": "AllForOne",
-  "version": "0.4.0",
-  "description": "One install. Every capability. A self-updating Qoder plugin with public skills, knowledge, deterministic tools, a built-in MCP server, local memory scaffolding, multi-role orchestration, design and diagram systems, secrets hygiene, and curated upstream packs. Minimal ships a curated quarter of the full inventory.",
+  "version": "0.5.0",
+  "description": "One install. Every capability. A self-updating Qoder plugin with public skills, knowledge, deterministic tools, a built-in MCP server, local memory scaffolding, a local-first long-term memory engine, multi-role orchestration, design and diagram systems, secrets hygiene, and curated upstream packs. Minimal ships a curated quarter of the full inventory.",
   "author": {
     "name": "AllForOne Contributors"
   },

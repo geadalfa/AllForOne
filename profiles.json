@@ -65,7 +65,8 @@
       "writing-for-agents",
       "diagram-design",
       "openworker-harness-builder",
-      "qm-team-agent-harness"
+      "qm-team-agent-harness",
+      "eling"
     ],
     "frontend": [
       "anti-slop-ui-design",
@@ -136,7 +137,8 @@
       "autoclip",
       "n8n-workflow-automation",
       "openworker-harness-builder",
-      "qm-team-agent-harness"
+      "qm-team-agent-harness",
+      "eling"
     ],
     "gaming": [
       "mfg-unlock-installer",
@@ -185,7 +187,8 @@
       "microsoft_reality_check_smart_tool_analysis.md",
       "qoder_harness_integration_and_privacy_gate.md",
       "openworker_harness_desktop.md",
-      "qm_multiplayer_agent_harness.md"
+      "qm_multiplayer_agent_harness.md",
+      "eling_ai_memory_engine.md"
     ],
     "frontend": [
       "ui_ux_anti_slop_design_engineering.md",
@@ -223,7 +226,8 @@
       "ha_mcp_home_assistant_automation.md",
       "ruview_wifi_csi_sensing.md",
       "dlss_mfg_unlock_non_rtx50.md",
-      "n8n_workflow_automation.md"
+      "n8n_workflow_automation.md",
+      "eling_ai_memory_engine.md"
     ],
     "gaming": [
       "dlss_mfg_unlock_non_rtx50.md",

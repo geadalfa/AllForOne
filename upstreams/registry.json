@@ -638,6 +638,21 @@
         "type": "bundled",
         "note": "Deployment reference and skill. The qm CLI runs on demand with npm exec; no server is deployed by the installer."
       }
+    },
+    {
+      "id": "eling",
+      "repo": "https://github.com/withabdul/eling.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "profiles": [
+        "engineering",
+        "automation"
+      ],
+      "description": "Local-first, zero-LLM long-term memory engine for coding agents with a SQLite ledger, hybrid recall, sleep consolidation, and hard-scrub forgetting.",
+      "install": {
+        "type": "bundled",
+        "note": "The eling skill and knowledge are vendored with Apache-2.0 attribution. The CLI is installed by the user from the upstream release; the upstream checkout is not cloned."
+      }
     }
   ]
 }
