@@ -45,6 +45,9 @@
   "profileTools": {
     "automation": [
       "n8n_workflow_tool.py"
+    ],
+    "security": [
+      "ai_hulud_guard.py"
     ]
   },
   "profiles": {
@@ -78,7 +81,8 @@
     "security": [
       "bughunter-defensive-review",
       "ghidra-headless-analysis",
-      "infisical-secrets"
+      "infisical-secrets",
+      "ai-hulud-defense"
     ],
     "finance": [
       "financial-etf-advisory",
@@ -202,7 +206,8 @@
       "cross_platform_uiux_qa_security_playbook.md",
       "ghidra_software_reverse_engineering.md",
       "qoder_harness_integration_and_privacy_gate.md",
-      "infisical_secrets_platform.md"
+      "infisical_secrets_platform.md",
+      "ai_hulud_agent_config_worm_defense.md"
     ],
     "finance": [
       "finance_economics_macro_micro_map.md",

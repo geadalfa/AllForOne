@@ -65,6 +65,10 @@ These repositories are registered for update tracking. Their skills or knowledge
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT with third-party asset licenses | `diagram-design` vendored with the upstream third-party notices. |
 | [yc-software/qm](https://github.com/yc-software/qm) | MIT | Deployment reference and skill; the CLI runs on demand and no server is deployed. |
 | [withabdul/eling](https://github.com/withabdul/eling) | Apache-2.0 | `eling` skill and knowledge vendored with attribution; the memory-engine CLI is installed by the user. |
+| [mondoohq/skillcheck](https://github.com/mondoohq/skillcheck) | Apache-2.0 | The `ai-hulud-defense` skill and knowledge reference this scanner; the CLI is installed by the user. |
+| [claude-world/claude-skill-antivirus](https://github.com/claude-world/claude-skill-antivirus) | MIT | The `ai-hulud-defense` skill and knowledge reference this scanner; the CLI is installed by the user. |
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Apache-2.0 | The `ai-hulud-defense` skill and knowledge reference this scanner; the CLI is installed by the user and needs a Snyk API token. |
+| [NMitchem/SkillScan](https://github.com/NMitchem/SkillScan) | MIT | The `ai-hulud-defense` skill and knowledge reference this scanner; the CLI is installed by the user. |
 
 ## Roblox upstreams
 

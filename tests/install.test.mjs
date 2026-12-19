@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { installAll } from '../lib/installer.mjs';
+import { resolveTools } from '../lib/profiles.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -40,7 +41,10 @@ test('minimal install registers, enables, and filters skills', () => {
     assert.ok(!fs.existsSync(path.join(result.pluginPath, 'knowledge', 'affine_local_first_knowledge_base.md')));
     assert.ok(fs.existsSync(path.join(result.pluginPath, 'tools', 'fetch_web.py')));
     assert.ok(!fs.existsSync(path.join(result.pluginPath, 'tools', 'financial_calculator.py')));
-    assert.equal(result.tools.length, 4);
+    assert.equal(
+      result.tools.length,
+      resolveTools({ root: ROOT, mode: 'minimal', profiles: ['engineering'] }).length
+    );
 
     const registry = JSON.parse(
       fs.readFileSync(path.join(qoderDir, 'plugins', 'installed_plugins_v2.json'), 'utf8')

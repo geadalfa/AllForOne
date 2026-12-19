@@ -46,6 +46,7 @@ Read this file first. Open only the one to three documents the task needs. All d
 | `claude_trading_skills_toolkit.md` | You are reviewing the provenance and limits of the trading skill pack. |
 | `ghidra_software_reverse_engineering.md` | You are installing Ghidra or running authorized headless binary analysis. |
 | `qoder_harness_integration_and_privacy_gate.md` | You are integrating a private agent install with Qoder and must audit the worktree, history, and commit metadata before publishing. |
+| `ai_hulud_agent_config_worm_defense.md` | You are detecting, containing, or preventing AI Hulud-style malware in agent configuration files and skills. |
 
 ## Finance
 

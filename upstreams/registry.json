@@ -653,6 +653,63 @@
         "type": "bundled",
         "note": "The eling skill and knowledge are vendored with Apache-2.0 attribution. The CLI is installed by the user from the upstream release; the upstream checkout is not cloned."
       }
+    },
+    {
+      "id": "skillcheck",
+      "repo": "https://github.com/mondoohq/skillcheck.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "profiles": [
+        "security",
+        "engineering"
+      ],
+      "description": "Scan installed AI agent skills, plugins, and MCP servers against the Mondoo AI Agent Security database, and validate skills repositories against the Agent Skills and AGENTS.md specifications.",
+      "install": {
+        "type": "bundled",
+        "note": "The ai-hulud-defense skill and knowledge are bundled. The CLI is installed by the user with npm (`npm i -g @mondoohq/skillcheck`); the upstream checkout is not cloned."
+      }
+    },
+    {
+      "id": "claude-skill-antivirus",
+      "repo": "https://github.com/claude-world/claude-skill-antivirus.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "security"
+      ],
+      "description": "Multi-engine security scanner and safe installer for Claude Code skills that scans a whole skill directory for malicious patterns, data exfiltration, and dangerous operations.",
+      "install": {
+        "type": "bundled",
+        "note": "The CLI is installed by the user with npm (`npm i -g claude-skill-antivirus`); the upstream checkout is not cloned."
+      }
+    },
+    {
+      "id": "snyk-agent-scan",
+      "repo": "https://github.com/snyk/agent-scan.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "profiles": [
+        "security"
+      ],
+      "description": "Discover and scan local agent components (harnesses, MCP servers, skills) for prompt injection, tool poisoning, and malware payloads; requires a Snyk API token.",
+      "install": {
+        "type": "bundled",
+        "note": "The CLI is installed by the user with pip or uvx (`pip install snyk-agent-scan`); it exits without SNYK_TOKEN. The upstream checkout is not cloned."
+      }
+    },
+    {
+      "id": "skillscan",
+      "repo": "https://github.com/NMitchem/SkillScan.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "security"
+      ],
+      "description": "Three-stage SKILL.md scanner: static audit with YAML and YARA rules, LLM behavioral prediction, and a Docker sandbox with canary files.",
+      "install": {
+        "type": "bundled",
+        "note": "The CLI is installed by the user with pip (`pip install skillscan`); on Windows set PYTHONUTF8=1 for text output. The upstream checkout is not cloned."
+      }
     }
   ]
 }
