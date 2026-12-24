@@ -139,7 +139,7 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 |---|---:|---|
 | Skills | 98 | Routed workflows for engineering, security, agent-file malware defense, finance, writing, research, UI, browser automation, documents, gaming, automation, and LLM work. |
 | Knowledge documents | 55 | Public reference material loaded one to three files at a time, never all at once. |
-| Deterministic tools | 18 | Token-efficient reads, web capture, document conversion, finance math, spec tracking, display analysis, browser cookie sync, n8n automation, DLSS MFG setup, AI Hulud IOC scanning, and more. |
+| Deterministic tools | 19 | Token-efficient reads, web capture, document conversion, finance math, spec tracking, display analysis, Agent Reach + Obscura URL bridge, browser cookie sync, n8n automation, DLSS MFG setup, AI Hulud IOC scanning, and more. |
 | MCP server | 1 | `allforone` stdio server with status, knowledge search, skill listing, memory search/add, update check, and policy tools. |
 | Memory | Local scaffold | `MEMORY.md`, topic files, and a secret-rejecting `memory_add` tool. Never published. |
 | Commands | 5 | `/allforone-install`, `/allforone-status`, `/allforone-update`, `/allforone-knowledge`, `/allforone-memory`. |
@@ -510,7 +510,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 </details>
 
 <details>
-<summary><b>Deterministic tools (18)</b> — click to expand</summary>
+<summary><b>Deterministic tools (19)</b> — click to expand</summary>
 
 | Tool | Purpose |
 |---|---|
@@ -531,6 +531,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `qoder_orchestra_setup.py` | Verify the Qoder Orchestra agents, hooks, plugin cache, and session markers without editing anything. |
 | `ai_hulud_guard.py` | Read-only offline IOC scan for the AI Hulud agent-config worm across a repository, the local host, or a skill directory. |
 | `obscura_cookie_sync.py` | Sync Firefox-family browser cookies (cookies.sqlite) into an Obscura identity cookie jar; optional Chrome export for legacy v10 stores. |
+| `reach_obscura_bridge.py` | Read a URL with Agent Reach first and fall back to the Obscura headless browser for login-walled pages; extracts metadata, Markdown text, and Instagram captions/media, and optionally downloads media. |
 | `macos-ocr.swift` | Native Vision OCR helper. |
 
 </details>
@@ -614,7 +615,7 @@ AllForOne/
 ├── commands/                     five user-invocable commands
 ├── skills/                       98 skills, one folder per skill
 ├── knowledge/                    55 public knowledge documents and INDEX.md
-├── tools/                        18 deterministic helpers
+├── tools/                        19 deterministic helpers
 ├── memory/                       empty local-memory templates
 ├── lib/                          installer, updater, Qoder registration, Claude payload
 ├── bin/                          CLI and MCP server

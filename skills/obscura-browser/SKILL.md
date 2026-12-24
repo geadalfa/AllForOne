@@ -1,6 +1,6 @@
 ---
 name: obscura-browser
-description: Drive the Obscura headless browser (CLI, MCP, CDP) for login-walled or JS-heavy pages, video and streaming sites, screenshots, and cookie-jar identities. Use when the user asks to read, watch, or summarize a link from Instagram, YouTube, Nexus Mods, or any site where plain fetch returns a login wall or empty shell; when importing browser cookies into an Obscura identity; or when an MCP browser tool is needed.
+description: Drive the Obscura headless browser (CLI, MCP, CDP) for login-walled or JS-heavy pages, video and streaming sites, screenshots, and cookie-jar identities, paired with Agent Reach through the reach_obscura_bridge tool. Use when the user asks to read, watch, or summarize a link from Instagram, YouTube, Nexus Mods, or any site where plain fetch or agent-reach returns a login wall or empty shell; when importing browser cookies into an Obscura identity; or when an MCP browser tool is needed.
 ---
 
 # Obscura Browser
@@ -70,6 +70,18 @@ Advertised tools (slim): `browser_navigate`, `browser_snapshot`, `browser_markdo
 2. Metadata first: yt-dlp gives caption, author, duration, and uploader for Instagram, YouTube, and many stream pages without login.
 3. To summarize what is actually in the video: download the media, build a contact sheet with ffmpeg (`fps=1/4,scale=270:-1,tile=4x2`), read the image, pull exact on-screen text from individual frames, then combine caption, on-screen text, and claims flagged as claims.
 4. If audio transcription is required and no speech-to-text key is configured, say so instead of guessing.
+
+## Paired with Agent Reach
+
+Agent Reach (`agent-reach read <url>`) reads public platforms natively (GitHub, YouTube, V2EX, Bilibili, general web) and returns structured JSON. On login-walled or JS-heavy pages it can return a login shell or an empty body, so pair the two with the bridge tool:
+
+```bash
+python tools/reach_obscura_bridge.py read <url>                    # Agent Reach first, Obscura fallback
+python tools/reach_obscura_bridge.py read <url> --browser-first    # skip Reach (Instagram, X, Threads, ...)
+python tools/reach_obscura_bridge.py read <url> --images ./slides  # save item media (carousel slides)
+```
+
+The bridge prints one JSON object. `route` is `agent-reach` when Reach returned usable content, otherwise `obscura` with `fallback_reason`. Obscura items carry Open Graph metadata, Markdown body text, and for Instagram the caption, stats, and the carousel/reel media list (largest image URL plus video URL when present).
 
 ## Guardrails and limits
 
