@@ -18,6 +18,7 @@ AllForOne's original code and prose are licensed under the PolyForm Noncommercia
 | `diagram-design` | MIT; bundled icons and fonts keep their own licenses | Copyright (c) Cathryn Lavery / LittleMight. See `licenses/diagram-design-LICENSE.txt` and `licenses/diagram-design-THIRD_PARTY_LICENSES.md`. |
 | `openworker-harness-builder` | MIT | Copyright (c) 2024 Andrew Ng. See `licenses/openworker-LICENSE.txt`. |
 | `eling` and its references | Apache-2.0 | Copyright (c) 2026 withabdul. See `licenses/eling-LICENSE.txt` and `licenses/eling-NOTICE.txt`. |
+| `obscura-browser` and `obscura_cookie_sync.py` (adapted) | Apache-2.0 | Copyright (c) h4ckf0r0day and Obscura contributors. See `licenses/obscura-LICENSE.txt`. |
 
 The defensive security subset is included for static review. Offensive-only classes and any material requiring a live target are not included.
 

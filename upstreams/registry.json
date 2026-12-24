@@ -710,6 +710,21 @@
         "type": "bundled",
         "note": "The CLI is installed by the user with pip (`pip install skillscan`); on Windows set PYTHONUTF8=1 for text output. The upstream checkout is not cloned."
       }
+    },
+    {
+      "id": "obscura",
+      "repo": "https://github.com/h4ckf0r0day/obscura.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "profiles": [
+        "research",
+        "automation"
+      ],
+      "description": "Headless browser engine in Rust and V8 for AI agents: CLI, CDP endpoint, MCP server, stealth mode, identities, and persistent cookie jars.",
+      "install": {
+        "type": "bundled",
+        "note": "The obscura-browser skill, knowledge, and cookie sync tool are bundled with Apache-2.0 attribution. The obscura binary is downloaded by the user from the upstream release; the upstream checkout is not cloned."
+      }
     }
   ]
 }

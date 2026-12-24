@@ -21,6 +21,7 @@ These are deterministic helpers. They are optional; every skill still works with
 | `qoder_orchestra_setup.py` | Verify the Qoder Orchestra agents, hooks, plugin cache, and session markers without editing anything. | Python 3.10+ |
 | `macos-ocr.swift` | Native Vision OCR helper. | macOS 13+, Swift toolchain |
 | `ai_hulud_guard.py` | Read-only offline IOC scan for the AI Hulud agent-config worm: repo checkout, local host, or skill directory. | Python 3.10+ |
+| `obscura_cookie_sync.py` | Sync Firefox-family (Zen) browser cookies into an Obscura identity cookie jar; optional Chrome export for legacy v10 stores. | Python 3.10+, Node.js for Chrome export |
 
 ## Examples
 
@@ -35,6 +36,8 @@ python tools/n8n_workflow_tool.py list --json
 python tools/n8n_workflow_tool.py export --dir ./n8n-backup
 python tools/ai_hulud_guard.py repo <repo-path>
 python tools/ai_hulud_guard.py host --json
+python tools/obscura_cookie_sync.py --identity <name>
+python tools/obscura_cookie_sync.py --identity <name> --apply
 ```
 
 ## Rules

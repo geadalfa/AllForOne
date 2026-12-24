@@ -101,6 +101,12 @@ Six repositories were studied and routed into skills, knowledge, and upstream tr
 
 The AFFiNE reference was refreshed to canary HEAD `c4f227a1d279` and stable release v0.27.4; the license split is unchanged.
 
+## Upstream toolkits (ingested 2026-12-24)
+
+| Document | Use when |
+|---|---|
+| `obscura_headless_browser_for_agents.md` | You need a headless browser for login-walled pages, CDP or MCP automation, stealth mode, identities, or cookie-jar import. |
+
 ## Privacy rule
 
 Nothing in this folder is a substitute for the user's private context. Do not add personal memory, employer data, internal endpoints, customer records, credentials, or private repository names to these documents. Run `privacy-publish-gate` before publishing any change.

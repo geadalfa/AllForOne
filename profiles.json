@@ -44,7 +44,8 @@
   ],
   "profileTools": {
     "automation": [
-      "n8n_workflow_tool.py"
+      "n8n_workflow_tool.py",
+      "obscura_cookie_sync.py"
     ],
     "security": [
       "ai_hulud_guard.py"
@@ -128,7 +129,8 @@
       "ghidra-headless-analysis",
       "socratic-tutor",
       "grilling",
-      "writing-for-agents"
+      "writing-for-agents",
+      "obscura-browser"
     ],
     "automation": [
       "automated-game-modding",
@@ -142,7 +144,8 @@
       "n8n-workflow-automation",
       "openworker-harness-builder",
       "qm-team-agent-harness",
-      "eling"
+      "eling",
+      "obscura-browser"
     ],
     "gaming": [
       "mfg-unlock-installer",
@@ -225,14 +228,16 @@
       "gbrain_agent_brain_patterns.md",
       "reading_habit_psychology.md",
       "psychology_mental_health_and_modern_problems.md",
-      "socratic_tutoring_method.md"
+      "socratic_tutoring_method.md",
+      "obscura_headless_browser_for_agents.md"
     ],
     "automation": [
       "ha_mcp_home_assistant_automation.md",
       "ruview_wifi_csi_sensing.md",
       "dlss_mfg_unlock_non_rtx50.md",
       "n8n_workflow_automation.md",
-      "eling_ai_memory_engine.md"
+      "eling_ai_memory_engine.md",
+      "obscura_headless_browser_for_agents.md"
     ],
     "gaming": [
       "dlss_mfg_unlock_non_rtx50.md",
