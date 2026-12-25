@@ -21,7 +21,7 @@
       "id": "konoha",
       "repo": "https://github.com/andycungkrinx91/konoha.git",
       "branch": "master",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "profiles": [
         "engineering",
         "automation"

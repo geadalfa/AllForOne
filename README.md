@@ -280,7 +280,7 @@ Manual Qoder import:
 | Repository | License | When it is used |
 |---|---|---|
 | [anti-slop](https://github.com/miqdadbadjuber/anti-slop) | MIT | Frontend and creative profiles; installed as a Qoder plugin if absent. |
-| [konoha](https://github.com/andycungkrinx91/konoha) | Apache-2.0 | Engineering and automation profiles; reference clone, manual MCP setup. |
+| [konoha](https://github.com/andycungkrinx91/konoha) | MIT | Engineering and automation profiles; reference clone, manual MCP setup. |
 | [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | MIT | Finance and data profiles; keyless subset vendored, upstream tracked. |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | MIT / CC BY 4.0 | Security profile. Ships a static code-review guide and skips upstream cloning. |
 | [gbrain](https://github.com/garrytan/gbrain) | MIT | Research and LLM profiles; conventions, no runtime. |
