@@ -9,6 +9,7 @@ Read this file first. Open only the one to three documents the task needs. All d
 | `anti_vibe_coding_engineering_protocol.md` | You need deterministic engineering rules, blast-radius analysis, and evidence labels. |
 | `disciplined_software_engineering_framework.md` | You need the design, debug, and delivery discipline for a non-trivial change. |
 | `spec_driven_development_and_token_compression.md` | The work is spec-first, cross-file, or token-heavy. |
+| `openspec_bmad_frd_stack.md` | You are writing an FRD, BRD, TRD, or requirement spec with OpenSpec and BMad Method. |
 | `agents_md_open_standard_specification.md` | You are writing or auditing AGENTS.md instructions. |
 | `software_qa_and_testing_discipline.md` | You need a test plan, regression gates, or UI state verification. |
 | `polyglot_architecture_and_graph_code_intelligence.md` | You are navigating a cross-language codebase or building an impact graph. |

@@ -725,6 +725,37 @@
         "type": "bundled",
         "note": "The obscura-browser skill, knowledge, and cookie sync tool are bundled with Apache-2.0 attribution. The obscura binary is downloaded by the user from the upstream release; the upstream checkout is not cloned."
       }
+    },
+    {
+      "id": "openspec",
+      "repo": "https://github.com/Fission-AI/OpenSpec.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "engineering",
+        "documents"
+      ],
+      "description": "AI-native spec-driven development system: CLI plus 13 agent skills for proposals, delta specs, design, tasks, verification, and archiving.",
+      "vendored": true,
+      "install": {
+        "type": "bundled",
+        "note": "The 13 OpenSpec workflow skills are vendored with MIT attribution. The CLI is installed by the user (`npm install -g @fission-ai/openspec@latest`, Node.js 22.20+); the upstream checkout is not cloned."
+      }
+    },
+    {
+      "id": "bmad-method",
+      "repo": "https://github.com/bmad-code-org/BMAD-METHOD.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "engineering",
+        "documents"
+      ],
+      "description": "Agent-assisted agile delivery framework (v7): analyst, PM, PO, architect, UX, and developer agents plus the facilitate engine for BRD, PRD, SRS, and architecture documents.",
+      "install": {
+        "type": "reference",
+        "note": "Install the core-tools and method modules with `npx bmad-method install -m method -t <tool> -y` or `npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'` and the same for skills/method; requires uv and a per-project `bmad setup` that writes `_bmad/`. No code is vendored."
+      }
     }
   ]
 }

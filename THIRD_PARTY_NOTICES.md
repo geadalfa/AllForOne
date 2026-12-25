@@ -19,6 +19,7 @@ AllForOne's original code and prose are licensed under the PolyForm Noncommercia
 | `openworker-harness-builder` | MIT | Copyright (c) 2024 Andrew Ng. See `licenses/openworker-LICENSE.txt`. |
 | `eling` and its references | Apache-2.0 | Copyright (c) 2026 withabdul. See `licenses/eling-LICENSE.txt` and `licenses/eling-NOTICE.txt`. |
 | `obscura-browser` and `obscura_cookie_sync.py` (adapted) | Apache-2.0 | Copyright (c) h4ckf0r0day and Obscura contributors. See `licenses/obscura-LICENSE.txt`. |
+| `openspec` and its 12 workflow skills | MIT | Copyright (c) FISSION AI INC. See `licenses/openspec-LICENSE.txt`. |
 
 The defensive security subset is included for static review. Offensive-only classes and any material requiring a live target are not included.
 
@@ -52,6 +53,7 @@ These are cloned into the AllForOne state directory when the matching profile or
 | [QoderAI/better-harness](https://github.com/QoderAI/better-harness) | MIT | Reference clone only. Qoder Desktop bundles an entry point; the standalone CLI is the npm package `@qoder-ai/better-harness`, not redistributed here. |
 | [QoderAI/Qoderian](https://github.com/QoderAI/Qoderian) | MIT (portions derived from Claudian, MIT) | Reference clone only. The Obsidian plugin is installed by the user from Obsidian's community list or a GitHub release, not redistributed here. |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Upstream tracking for three adapted skills (`grilling`, `codebase-deepening`, `writing-for-agents`). See `licenses/mattpocock-skills-LICENSE.txt`. |
+| [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | MIT | Reference clone only. The BMad v7 skills are installed by the user with `npx bmad-method` or `npx skills add`; no BMad code is vendored. |
 
 ## Bundled references (not cloned)
 
@@ -60,6 +62,7 @@ These repositories are registered for update tracking. Their skills or knowledge
 | Repository | License | Use |
 |---|---|---|
 | [thesysdev/openui](https://github.com/thesysdev/openui) | MIT | Knowledge and skill bundled; upstream is not cloned. |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | MIT | The 13 OpenSpec workflow skills are vendored with attribution; the CLI is installed by the user from npm and the upstream is not cloned. |
 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | MIT | `openworker-harness-builder` vendored; desktop app installed by the user. |
 | [Infisical/infisical](https://github.com/Infisical/infisical) | MIT core; `ee/` directories have a separate enterprise license | Reference and skill only; `ee/` code is never vendored. |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT repository; each DESIGN.md uses the getdesign.md License | Fetched per project by the user; the files are not republished or used for model training. |

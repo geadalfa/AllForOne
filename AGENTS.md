@@ -14,7 +14,7 @@ claude plugin install allforone-minimal@allforone
 claude plugin install allforone-full@allforone
 ```
 
-Minimal carries a curated quarter of the Full inventory; Full carries all 98 skills and 55 knowledge documents. Install one edition only. Verify with `claude plugin list` and report its real output. Tell the user to start a new session or run `/reload-plugins`. Updates run through `claude plugin marketplace update allforone` and `claude plugin update <edition>@allforone`; the plugin never self-updates a Claude-managed install. For Claude Desktop without the marketplace, use the MCP template in `integrations/claude/claude_desktop_config.example.json`.
+Minimal carries a curated quarter of the Full inventory; Full carries all 112 skills and 56 knowledge documents. Install one edition only. Verify with `claude plugin list` and report its real output. Tell the user to start a new session or run `/reload-plugins`. Updates run through `claude plugin marketplace update allforone` and `claude plugin update <edition>@allforone`; the plugin never self-updates a Claude-managed install. For Claude Desktop without the marketplace, use the MCP template in `integrations/claude/claude_desktop_config.example.json`.
 
 ## Qoder
 

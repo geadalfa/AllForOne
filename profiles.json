@@ -70,7 +70,21 @@
       "diagram-design",
       "openworker-harness-builder",
       "qm-team-agent-harness",
-      "eling"
+      "eling",
+      "sad-profile",
+      "openspec",
+      "openspec-explore",
+      "openspec-propose",
+      "openspec-new-change",
+      "openspec-continue-change",
+      "openspec-ff-change",
+      "openspec-update-change",
+      "openspec-apply-change",
+      "openspec-verify-change",
+      "openspec-sync-specs",
+      "openspec-archive-change",
+      "openspec-bulk-archive-change",
+      "openspec-onboard"
     ],
     "frontend": [
       "anti-slop-ui-design",
@@ -158,7 +172,21 @@
     "documents": [
       "document-ocr-and-conversion",
       "macos-dmg-builder",
-      "diagram-design"
+      "diagram-design",
+      "sad-profile",
+      "openspec",
+      "openspec-explore",
+      "openspec-propose",
+      "openspec-new-change",
+      "openspec-continue-change",
+      "openspec-ff-change",
+      "openspec-update-change",
+      "openspec-apply-change",
+      "openspec-verify-change",
+      "openspec-sync-specs",
+      "openspec-archive-change",
+      "openspec-bulk-archive-change",
+      "openspec-onboard"
     ],
     "creative": [
       "bailian-cli",
@@ -195,7 +223,8 @@
       "qoder_harness_integration_and_privacy_gate.md",
       "openworker_harness_desktop.md",
       "qm_multiplayer_agent_harness.md",
-      "eling_ai_memory_engine.md"
+      "eling_ai_memory_engine.md",
+      "openspec_bmad_frd_stack.md"
     ],
     "frontend": [
       "ui_ux_anti_slop_design_engineering.md",
@@ -249,7 +278,8 @@
       "high_precision_ocr_and_document_conversion.md",
       "macos_native_dmg_app_development.md",
       "windows_desktop_app_engineering.md",
-      "diagram_design_editorial_svg.md"
+      "diagram_design_editorial_svg.md",
+      "openspec_bmad_frd_stack.md"
     ],
     "creative": [
       "ui_ux_anti_slop_design_engineering.md",
