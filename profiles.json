@@ -84,7 +84,8 @@
       "openspec-sync-specs",
       "openspec-archive-change",
       "openspec-bulk-archive-change",
-      "openspec-onboard"
+      "openspec-onboard",
+      "herdr-kit"
     ],
     "frontend": [
       "anti-slop-ui-design",
@@ -159,7 +160,8 @@
       "openworker-harness-builder",
       "qm-team-agent-harness",
       "eling",
-      "obscura-browser"
+      "obscura-browser",
+      "herdr-kit"
     ],
     "gaming": [
       "mfg-unlock-installer",
@@ -224,7 +226,8 @@
       "openworker_harness_desktop.md",
       "qm_multiplayer_agent_harness.md",
       "eling_ai_memory_engine.md",
-      "openspec_bmad_frd_stack.md"
+      "openspec_bmad_frd_stack.md",
+      "herdr_kit_desktop_workspace.md"
     ],
     "frontend": [
       "ui_ux_anti_slop_design_engineering.md",
@@ -266,7 +269,8 @@
       "dlss_mfg_unlock_non_rtx50.md",
       "n8n_workflow_automation.md",
       "eling_ai_memory_engine.md",
-      "obscura_headless_browser_for_agents.md"
+      "obscura_headless_browser_for_agents.md",
+      "herdr_kit_desktop_workspace.md"
     ],
     "gaming": [
       "dlss_mfg_unlock_non_rtx50.md",

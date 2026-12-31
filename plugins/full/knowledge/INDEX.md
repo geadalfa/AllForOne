@@ -108,6 +108,12 @@ The AFFiNE reference was refreshed to canary HEAD `c4f227a1d279` and stable rele
 |---|---|
 | `obscura_headless_browser_for_agents.md` | You need a headless browser for login-walled pages, CDP or MCP automation, stealth mode, identities, or cookie-jar import. |
 
+## Upstream toolkits (ingested 2026-12-31)
+
+| Document | Use when |
+|---|---|
+| `herdr_kit_desktop_workspace.md` | You are working with Herdr, its herdr-kit layout and mod, the CEO workspace fork, or the upstream pull workflow. |
+
 ## Privacy rule
 
 Nothing in this folder is a substitute for the user's private context. Do not add personal memory, employer data, internal endpoints, customer records, credentials, or private repository names to these documents. Run `privacy-publish-gate` before publishing any change.

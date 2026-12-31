@@ -756,6 +756,21 @@
         "type": "reference",
         "note": "Install the core-tools and method modules with `npx bmad-method install -m method -t <tool> -y` or `npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'` and the same for skills/method; requires uv and a per-project `bmad setup` that writes `_bmad/`. No code is vendored."
       }
+    },
+    {
+      "id": "herdr-kit",
+      "repo": "https://github.com/geadalfa/herdr-kit.git",
+      "branch": "main",
+      "license": "MIT",
+      "profiles": [
+        "engineering",
+        "automation"
+      ],
+      "description": "Herdr layout and mod: a desktop workspace for many coding agents with a thread list, chat, and files/changes panel. The fork keeps the CEO workspace layer (PM-led thread, OpenCode subagents, progress updates).",
+      "install": {
+        "type": "reference",
+        "note": "Reference only. Clone the fork and build from source with `install.ps1 -FromSource` (Windows) or `install.sh` (Linux/macOS); copy the OpenCode agent overlay from the fork's `extras/` folder. Pull upstream with `scripts/upstream-pull.ps1` and never run the upstream installer over the fork. No code is vendored."
+      }
     }
   ]
 }

@@ -11,11 +11,11 @@
 <p align="center">
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Qoder-plugin-27BD51?style=flat-square" alt="Qoder plugin"></a>
   <a href="https://github.com/geadalfa/AllForOne"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?style=flat-square" alt="Claude Code plugin"></a>
-  <img src="https://img.shields.io/badge/version-0.5.0-6b7280?style=flat-square" alt="Version 0.5.0">
-  <img src="https://img.shields.io/badge/skills-112-7c3aed?style=flat-square" alt="112 skills">
-  <img src="https://img.shields.io/badge/knowledge-56-0ea5e9?style=flat-square" alt="56 knowledge documents">
+  <img src="https://img.shields.io/badge/version-0.6.0-6b7280?style=flat-square" alt="Version 0.6.0">
+  <img src="https://img.shields.io/badge/skills-113-7c3aed?style=flat-square" alt="113 skills">
+  <img src="https://img.shields.io/badge/knowledge-57-0ea5e9?style=flat-square" alt="57 knowledge documents">
   <img src="https://img.shields.io/badge/MCP-server-f59e0b?style=flat-square" alt="Built-in MCP server">
-  <img src="https://img.shields.io/badge/upstreams-51-ef4444?style=flat-square" alt="51 upstream repositories">
+  <img src="https://img.shields.io/badge/upstreams-52-ef4444?style=flat-square" alt="52 upstream repositories">
   <img src="https://img.shields.io/badge/license-Noncommercial-f59e0b?style=flat-square" alt="PolyForm Noncommercial 1.0.0">
   <img src="https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 18+">
 </p>
@@ -38,15 +38,16 @@
 | Codex CLI or ChatGPT desktop | Add the AllForOne marketplace and choose Minimal or Full | Portable skills and public references |
 | ChatGPT web | Upload the ChatGPT ZIP to a workspace, or add its files to a Project | A writing, planning, and software review workflow with four public references |
 | Qoder | Choose Minimal or Full, or import the Qoder ZIP | Qoder skills, commands, MCP, memory scaffolding, optional upstreams, multi-role orchestration, and update checks |
+| Herdr | Install AllForOne, then follow the Herdr guide in `integrations/herdr/README.md` | The `herdr-kit` skill for the Herdr desktop workspace and its mod, plus the upstream pull workflow |
 
 ### Claude Code and Claude Desktop
 
-Use the Claude marketplace. Full covers the 112 skills and 56 knowledge documents in the [AllForOne inventory](#what-you-get); Minimal is generated from the same inventory and carries a curated quarter of it. No hand-maintained count exists to drift.
+Use the Claude marketplace. Full covers the 113 skills and 57 knowledge documents in the [AllForOne inventory](#what-you-get); Minimal is generated from the same inventory and carries a curated quarter of it. No hand-maintained count exists to drift.
 
 | Edition | Skills | AllForOne guides | Includes |
 |---|---:|---:|---|
-| **AllForOne Claude Minimal** | 29 | 14 | A quarter of the inventory, the reference library, the five commands, the local MCP server, and portable memory. |
-| **AllForOne Claude Full** | 112 | 56 | Complete skill inventory, the indexed knowledge library, all deterministic tools, the local MCP server, and portable memory. |
+| **AllForOne Claude Minimal** | 30 | 15 | A quarter of the inventory, the reference library, the five commands, the local MCP server, and portable memory. |
+| **AllForOne Claude Full** | 113 | 57 | Complete skill inventory, the indexed knowledge library, all deterministic tools, the local MCP server, and portable memory. |
 
 ```sh
 claude plugin marketplace add geadalfa/AllForOne
@@ -58,7 +59,7 @@ claude plugin install allforone-full@allforone
 
 Verify with `claude plugin list`, then run `/reload-plugins` or start a new session. Skills run as `/allforone-full:<skill>`. The five commands are `/allforone-full:install`, `:status`, `:update`, `:knowledge`, and `:memory`. To switch editions, uninstall the current one first with `claude plugin uninstall <edition>@allforone`.
 
-**Claude Desktop.** Open **Customize → Plugins → Add → Add marketplace**, enter `geadalfa/AllForOne`, then add one edition. Skills and commands load in chat and desktop sessions. The local MCP server and the session bootstrap run in Claude Code and in Cowork sessions that run on your machine; chat conversations skip local servers. To upload an edition manually, download [allforone-0.5.0.claude-minimal.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.5.0/allforone-0.5.0.claude-minimal.zip) or [allforone-0.5.0.claude-full.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.5.0/allforone-0.5.0.claude-full.zip) and use **Add → Upload plugin**. Each ZIP holds one edition with its `.claude-plugin/plugin.json` at the root.
+**Claude Desktop.** Open **Customize → Plugins → Add → Add marketplace**, enter `geadalfa/AllForOne`, then add one edition. Skills and commands load in chat and desktop sessions. The local MCP server and the session bootstrap run in Claude Code and in Cowork sessions that run on your machine; chat conversations skip local servers. To upload an edition manually, download [allforone-0.6.0.claude-minimal.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.6.0/allforone-0.6.0.claude-minimal.zip) or [allforone-0.6.0.claude-full.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.6.0/allforone-0.6.0.claude-full.zip) and use **Add → Upload plugin**. Each ZIP holds one edition with its `.claude-plugin/plugin.json` at the root.
 
 **Desktop MCP without the marketplace.** Add the server to the Claude Desktop MCP configuration, replacing the placeholder with this repository's path. The template is in [`integrations/claude/claude_desktop_config.example.json`](integrations/claude/claude_desktop_config.example.json). The server exposes status, knowledge search and read, skill listing, memory search and add, update check, and policy. Memory stays in `~/.allforone/memory` and is shared with the Qoder and Codex editions.
 
@@ -66,12 +67,12 @@ Verify with `claude plugin list`, then run `/reload-plugins` or start a new sess
 
 ### Codex and ChatGPT desktop
 
-Choose one edition. Full covers the 112 skills and 56 knowledge documents in the [AllForOne inventory](#what-you-get), with Codex paths and workflows for the local tools and memory. Minimal is generated from the same inventory and carries a curated quarter of it.
+Choose one edition. Full covers the 113 skills and 57 knowledge documents in the [AllForOne inventory](#what-you-get), with Codex paths and workflows for the local tools and memory. Minimal is generated from the same inventory and carries a curated quarter of it.
 
 | Edition | Skills | AllForOne guides | Includes |
 |---|---:|---:|---|
-| **AllForOne Minimal** | 29 | 14 | A quarter of the inventory: engineering, design direction, diagrams, exact output, technical writing, software QA, security research, and a reference library. |
-| **AllForOne Full** | 112 | 56 | Complete skill inventory, the indexed knowledge library, local helper scripts, and Codex-local memory. |
+| **AllForOne Minimal** | 30 | 15 | A quarter of the inventory: engineering, design direction, diagrams, exact output, technical writing, software QA, security research, and a reference library. |
+| **AllForOne Full** | 113 | 57 | Complete skill inventory, the indexed knowledge library, local helper scripts, and Codex-local memory. |
 
 Both editions load skills from the installed plugin. Individual workflows may require Python, Node.js, a supported operating system, or an authorized external CLI or MCP connection. Minimal includes a quarter of the deterministic tools; Full includes all of them. The marketplace pattern comes from [anti-slop](https://github.com/miqdadbadjuber/anti-slop/blob/7f6a03df2931c12cb244dc4ab14ee4866b0ac2ba/README.md#codex---plugin).
 
@@ -98,7 +99,7 @@ If you used the v0.2.0 `npx` installer, remove that copy with `npx --yes github:
 
 ### ChatGPT web
 
-Download [allforone-0.5.0.chatgpt.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.5.0/allforone-0.5.0.chatgpt.zip). Choose the route available in your account.
+Download [allforone-0.6.0.chatgpt.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.6.0/allforone-0.6.0.chatgpt.zip). Choose the route available in your account.
 
 - **Workspace plugin.** An administrator with plugin upload access can upload the ZIP in the workspace plugin settings and enable it for the intended users.
 - **Personal Project.** Extract the ZIP. Open a ChatGPT Project and add the four Markdown files from `skills/allforone-workbench/references/` as project sources. Copy the body of `skills/allforone-workbench/SKILL.md`, starting below the closing `---`, into the Project instructions. Start a chat inside that Project and ask it to review a draft against the references.
@@ -110,13 +111,19 @@ The web edition uses text instructions and uploaded files. It needs no local exe
 Minimal installs a curated quarter of the full inventory, plus any extra profiles you choose. The quarter is recalculated from the live inventory on every release, so new skills, documents, and tools stay proportional. Full installs the complete public Qoder pack. Choose one command.
 
 ```sh
-npx --yes github:geadalfa/AllForOne#v0.5.0 install --minimal
-npx --yes github:geadalfa/AllForOne#v0.5.0 install --full
+npx --yes github:geadalfa/AllForOne#v0.6.0 install --minimal
+npx --yes github:geadalfa/AllForOne#v0.6.0 install --full
 ```
 
-For manual installation, download [allforone-0.5.0.qoder.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.5.0/allforone-0.5.0.qoder.zip). Open **Settings → Plugins → + Create Plugin → Import from local folder or ZIP**, enable AllForOne, and restart Qoder. The Qoder CLI installation protocol for assistants is in [AGENTS.md](AGENTS.md).
+For manual installation, download [allforone-0.6.0.qoder.zip](https://github.com/geadalfa/AllForOne/releases/download/v0.6.0/allforone-0.6.0.qoder.zip). Open **Settings → Plugins → + Create Plugin → Import from local folder or ZIP**, enable AllForOne, and restart Qoder. The Qoder CLI installation protocol for assistants is in [AGENTS.md](AGENTS.md).
 
-The sections below describe the Qoder edition. The [release page](https://github.com/geadalfa/AllForOne/releases/tag/v0.5.0) lists downloadable files and their SHA-256 checksums.
+The sections below describe the Qoder edition. The [release page](https://github.com/geadalfa/AllForOne/releases/tag/v0.6.0) lists downloadable files and their SHA-256 checksums.
+
+### Herdr
+
+Herdr is a desktop app for running several coding agents in one window; herdr-kit is its layout and mod (thread list, chat, files/changes). Install AllForOne, clone the herdr-kit fork, build it from source, and copy the OpenCode agent overlay from the fork's `extras/` folder into the local agent directory. The full guide is [`integrations/herdr/README.md`](integrations/herdr/README.md).
+
+The `herdr-kit` skill covers the `herdr-app` and `kit` commands and the upstream rule: upstream notifications only prompt a pull into the fork with `scripts/upstream-pull.ps1`, the Kit updates channel stays on Manual, and the upstream installer is never run over the fork.
 
 ## DLSS MFG on RTX 20/30/40
 
@@ -137,15 +144,15 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 
 | Component | Count | What it does |
 |---|---:|---|
-| Skills | 112 | Routed workflows for engineering, security, agent-file malware defense, finance, writing, research, UI, browser automation, documents, gaming, automation, LLM work, and requirement/FRD authoring. |
-| Knowledge documents | 56 | Public reference material loaded one to three files at a time, never all at once. |
+| Skills | 113 | Routed workflows for engineering, security, agent-file malware defense, finance, writing, research, UI, browser automation, documents, gaming, automation, LLM work, and requirement/FRD authoring. |
+| Knowledge documents | 57 | Public reference material loaded one to three files at a time, never all at once. |
 | Deterministic tools | 19 | Token-efficient reads, web capture, document conversion, finance math, spec tracking, display analysis, Agent Reach + Obscura URL bridge, browser cookie sync, n8n automation, DLSS MFG setup, AI Hulud IOC scanning, and more. |
 | MCP server | 1 | `allforone` stdio server with status, knowledge search, skill listing, memory search/add, update check, and policy tools. |
 | Memory | Local scaffold | `MEMORY.md`, topic files, and a secret-rejecting `memory_add` tool. Never published. |
 | Commands | 5 | `/allforone-install`, `/allforone-status`, `/allforone-update`, `/allforone-knowledge`, `/allforone-memory`. |
 | Hooks | SessionStart | Injects a compact bootstrap and starts the daily update check in the background. |
 | Client editions | 4 | Qoder plugin, Claude Code Minimal and Full, Codex Minimal and Full. ChatGPT web ships as its own ZIP. |
-| Upstream packs | 51 | Selected by profile. The defensive review guide is bundled locally. |
+| Upstream packs | 52 | Selected by profile. The defensive review guide is bundled locally. |
 
 ## Minimal vs Full
 
@@ -154,12 +161,12 @@ Single-player only. Never stack both stacks in one game folder. The full guide i
 | Inventory share | A curated quarter (auto-scaled) | 100% |
 | Core skills | A quarter by default | All |
 | Chosen profile skills | Add on top | All |
-| Knowledge documents | A quarter plus matching docs | All 56 |
-| Tools | A quarter | All 18 |
+| Knowledge documents | A quarter plus matching docs | All 57 |
+| Tools | A quarter | All 19 |
 | MCP server | Yes | Yes |
 | Local memory scaffold | Yes | Yes |
 | Claude edition | Same quarter | Same 100% |
-| Upstream repositories | Matching profiles only | All 51 |
+| Upstream repositories | Matching profiles only | All 52 |
 | Install time | Short | Longer; clones every tracked repository |
 
 `profiles.json` stores `minimalShare: 0.25`. The installer computes `ceil(25%)` of the live skill, knowledge, and tool inventory, then fills from the curated core lists. Add a new skill, document, tool, or upstream and the Minimal edition grows with it on the next build; no hand-maintained count exists to drift.
@@ -169,8 +176,8 @@ Profiles: `engineering`, `frontend`, `security`, `finance`, `writing`, `research
 Non-interactive minimal install:
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.5.0 install --minimal --yes
-npx --yes github:geadalfa/AllForOne#v0.5.0 install --minimal --profiles engineering,security --yes
+npx --yes github:geadalfa/AllForOne#v0.6.0 install --minimal --yes
+npx --yes github:geadalfa/AllForOne#v0.6.0 install --minimal --profiles engineering,security --yes
 ```
 
 ## How it works
@@ -211,14 +218,14 @@ Auto-update is **on by default** for both the plugin and the upstream repositori
 Disable later:
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.5.0 config autoUpdate.self false
-npx --yes github:geadalfa/AllForOne#v0.5.0 config autoUpdate.upstreams false
+npx --yes github:geadalfa/AllForOne#v0.6.0 config autoUpdate.self false
+npx --yes github:geadalfa/AllForOne#v0.6.0 config autoUpdate.upstreams false
 ```
 
 Force a check:
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.5.0 update --force
+npx --yes github:geadalfa/AllForOne#v0.6.0 update --force
 ```
 
 ## Privacy
@@ -270,7 +277,7 @@ Manual Qoder import:
 ## After install
 
 1. Restart Qoder.
-2. Run `npx --yes github:geadalfa/AllForOne#v0.5.0 status`, or `/allforone-status`.
+2. Run `npx --yes github:geadalfa/AllForOne#v0.6.0 status`, or `/allforone-status`.
 3. Confirm the version, plugin path, skill count, and update flags.
 4. Try a task that crosses domains, for example: “Review this diff, check the UI against the anti-slop rules, and verify the security-sensitive paths.”
 5. The agent should load only the matching skills and at most three knowledge documents.
@@ -317,6 +324,7 @@ Manual Qoder import:
 | [SkillScan](https://github.com/NMitchem/SkillScan) | MIT | Security profile; SKILL.md scanner referenced by the defense skill, the CLI is installed by the user with pip. |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | MIT | Engineering and documents profiles; 13 workflow skills vendored with attribution, the CLI is installed by the user from npm. |
 | [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) | MIT | Engineering and documents profiles; reference clone. Install the core-tools and method skills with `npx bmad-method` or `npx skills add`, then run `bmad setup` per project; requires uv. |
+| [herdr-kit](https://github.com/geadalfa/herdr-kit) | MIT | Engineering and automation profiles; reference only. Build the fork from source, never run the upstream installer over it, and pull upstream with `scripts/upstream-pull.ps1`. |
 
 | [roblox-brain](https://github.com/TabooHarmony/roblox-brain) | MIT | Gaming profile; optional local skill pack, upstream tracked. |
 | [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) | MIT | Gaming profile; version-stamped Roblox and Luau skill. |
@@ -341,7 +349,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 <!-- INVENTORY:START -->
 
 <details>
-<summary><b>Skills (112)</b> — click to expand</summary>
+<summary><b>Skills (113)</b> — click to expand</summary>
 
 | Skill | What it does |
 |---|---|
@@ -385,6 +393,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `ghidra-headless-analysis` | Install Ghidra and run authorized, repeatable headless analysis on local binaries: project setup, post-scripts, PyGhidra, and evidence exports. |
 | `github-release-sync` | Use when publishing a GitHub release for a desktop or CLI app. Rebuilds the app, uploads the installer, portable archive, and SHA256SUMS to the matching GitHub release, then verifies every asset URL. |
 | `grilling` | Interview the user in rounds over a design tree until every branch is resolved. Numbered questions, recommended answers, facts looked up by the agent, decisions left to the user. |
+| `herdr-kit` | Use when working with Herdr, its herdr-kit layout and mod, or the CEO workspace fork — herdr-app and kit commands, source install, and pulling upstream without running the upstream installer. |
 | `holistic-financial-advisor` | Institutional-grade personal finance, wealth accumulation, cashflow defense, income scaling, and portfolio advisory skill. Enforces the 4-stage Financial Waterfall, zero-raw-math execution via financial_calculator.py, Socratic… |
 | `human-technical-writing` | Write human-grade technical documentation, in-app UX microcopy, PR reviews, and developer communication without AI slop. Enforces Google/Apple/Microsoft style guides, bans sycophancy and statistical AI clichés, and applies… |
 | `humanizer-id` | Use when editing Indonesian prose. Preserves meaning while removing translationese, light verbs, formulaic rhetoric, and weak sentence rhythm. |
@@ -462,7 +471,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 </details>
 
 <details>
-<summary><b>Knowledge documents (56)</b> — click to expand</summary>
+<summary><b>Knowledge documents (57)</b> — click to expand</summary>
 
 | Document | What it covers |
 |---|---|
@@ -486,6 +495,7 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `gbrain_agent_brain_patterns.md` | You are maintaining agent memory, knowledge, or asset hygiene. |
 | `ghidra_software_reverse_engineering.md` | You are installing Ghidra or running authorized headless binary analysis. |
 | `ha_mcp_home_assistant_automation.md` | You are evaluating or using a Home Assistant MCP server. |
+| `herdr_kit_desktop_workspace.md` | You are working with Herdr, its herdr-kit layout and mod, the CEO workspace fork, or the upstream pull workflow. |
 | `high_precision_ocr_and_document_conversion.md` | You are extracting text, tables, or structure from PDFs and scans. |
 | `hkuds_cli_anything_agent_native_cli.md` | You are finding or installing an agent-native CLI for desktop software. |
 | `holistic_financial_agent_intelligence.md` | You need the full personal-finance advisory framework. |
@@ -575,15 +585,16 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 | `.claude-plugin/marketplace.json` | Claude Code and Claude Desktop marketplace with the Minimal and Full Claude editions. |
 | `.agents/plugins/marketplace.json` | AllForOne marketplace with Minimal and Full editions for ChatGPT desktop and Codex CLI. |
 | `plugins/claude-minimal` + `plugins/claude-full` | Generated Claude editions. Each has its own `.claude-plugin/plugin.json`, commands, hooks, `.mcp.json`, and a Node runtime under `runtime/`; no top-level `bin/`, so Claude chat and Cowork accept the upload. |
-| `plugins/minimal` + `plugins/full` | Generated Codex editions. Full contains 112 skills, 56 indexed documents, and local helper files; Minimal contains a generated quarter plus a reference library. |
+| `plugins/minimal` + `plugins/full` | Generated Codex editions. Full contains 113 skills, 57 indexed documents, and local helper files; Minimal contains a generated quarter plus a reference library. |
 | `integrations/claude/` | Claude adaptations: five commands, the session bootstrap, and a Desktop MCP configuration template. |
 | `integrations/codex/` | Codex adaptations for shared skills, knowledge, and the local memory helper. |
 | `integrations/chatgpt/` | Workbench instructions used to build the ChatGPT web ZIP. |
+| `integrations/herdr/` | Herdr integration guide: install, OpenCode agent overlay, workflow, and the upstream pull rule. |
 | `.mcp.json + bin/mcp-server.mjs` | Built-in stdio MCP server: status, knowledge search/read, skill list, memory search/add, update check, and policy. |
 | `commands/ (5)` | User commands: install, status, update, knowledge, and memory. |
 | `hooks/hooks.json` | SessionStart bootstrap plus the daily cached update check. |
 | `profiles.json` | Core set plus 12 profiles: engineering, frontend, security, finance, writing, research, automation, gaming, documents, creative, llm, data. |
-| `upstreams/registry.json` | Registry of 51 tracked third-party repositories and their install mode. |
+| `upstreams/registry.json` | Registry of 52 tracked third-party repositories and their install mode. |
 | `lib/ + bin/` | Installer, updater, Qoder registration, state, memory, and CLI entry point. |
 | `scripts/` | Validate the manifest and assets, run the privacy scan, and build the release ZIP. |
 | `tests/` | Installer, updater, manifest, MCP, hook, and release-pack tests. |
@@ -611,14 +622,14 @@ Every skill, knowledge document, tool, memory surface, and plugin surface in thi
 
 | Command | Purpose |
 |---|---|
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 install --minimal` | Minimal install. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 install --full` | Full install. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 status` | Installed version, paths, skills, upstreams, update state. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 update` | Daily cached update check. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 update --force` | Ignore the cache. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 profiles` | List profiles and skill counts. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 config autoUpdate.self false` | Disable self-update. |
-| `npx --yes github:geadalfa/AllForOne#v0.5.0 uninstall` | Remove the plugin registration. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 install --minimal` | Minimal install. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 install --full` | Full install. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 status` | Installed version, paths, skills, upstreams, update state. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 update` | Daily cached update check. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 update --force` | Ignore the cache. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 profiles` | List profiles and skill counts. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 config autoUpdate.self false` | Disable self-update. |
+| `npx --yes github:geadalfa/AllForOne#v0.6.0 uninstall` | Remove the plugin registration. |
 
 ## Repository layout
 
@@ -630,16 +641,16 @@ AllForOne/
 ├── .mcp.json                     built-in MCP server declaration
 ├── hooks/hooks.json              SessionStart bootstrap
 ├── commands/                     five user-invocable commands
-├── skills/                       112 skills, one folder per skill
-├── knowledge/                    56 public knowledge documents and INDEX.md
+├── skills/                       113 skills, one folder per skill
+├── knowledge/                    57 public knowledge documents and INDEX.md
 ├── tools/                        19 deterministic helpers
 ├── memory/                       empty local-memory templates
 ├── lib/                          installer, updater, Qoder registration, Claude payload
 ├── bin/                          CLI and MCP server
-├── upstreams/registry.json       51 tracked third-party repositories
+├── upstreams/registry.json       52 tracked third-party repositories
 ├── profiles.json                 core, minimalShare, profiles, and knowledge/tool mapping
 ├── plugins/                      Generated Claude and Codex Minimal and Full editions
-├── integrations/                 Claude and Codex adaptations plus ChatGPT Workbench source
+├── integrations/                 Claude, Codex, and Herdr adaptations plus ChatGPT Workbench source
 ├── scripts/                      validation, privacy scan, marketplace builds, and packaging
 └── tests/                        installer, updater, MCP, hook, Claude, and release-pack tests
 ```
@@ -665,7 +676,7 @@ npm run pack:claude
 ## Uninstall
 
 ```bash
-npx --yes github:geadalfa/AllForOne#v0.5.0 uninstall
+npx --yes github:geadalfa/AllForOne#v0.6.0 uninstall
 ```
 
 Add `--purge --yes` to also remove the local state directory, including portable memory and upstream clones. Restart Qoder afterward.

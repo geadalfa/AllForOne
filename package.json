@@ -1,7 +1,7 @@
 {
   "name": "allforone",
-  "version": "0.5.0",
-  "description": "Qoder capability pack, Claude Code plugin, local Codex plugin, and portable ChatGPT workflows.",
+  "version": "0.6.0",
+  "description": "Qoder capability pack, Claude Code plugin, local Codex plugin, portable ChatGPT workflows, and Herdr workspace integration.",
   "type": "module",
   "bin": {
     "allforone": "bin/allforone.mjs"
