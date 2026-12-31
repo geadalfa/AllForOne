@@ -22,6 +22,7 @@ Herdr is a desktop app for running several coding agents in one window; herdr-ki
 
 - Install: install AllForOne, clone the herdr-kit fork, build from source (`install.ps1 -FromSource` on Windows, `install.sh` on Linux/macOS), and copy the OpenCode agent overlay from the fork's `extras/` folder.
 - Upstream updates are never auto-installed. The app notifies when the central upstream has commits; pull into the fork with `scripts/upstream-pull.ps1`, keep the Kit updates channel on Manual, and never run the upstream installer over the fork.
+- Scope: the `herdr-kit` skill and the `herdr_kit_desktop_workspace.md` knowledge document ship in Full, or in Minimal with the `engineering` or `automation` profile (`--minimal --profiles engineering,automation`).
 
 ## Qoder
 

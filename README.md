@@ -123,7 +123,7 @@ The sections below describe the Qoder edition. The [release page](https://github
 
 Herdr is a desktop app for running several coding agents in one window; herdr-kit is its layout and mod (thread list, chat, files/changes). Install AllForOne, clone the herdr-kit fork, build it from source, and copy the OpenCode agent overlay from the fork's `extras/` folder into the local agent directory. The full guide is [`integrations/herdr/README.md`](integrations/herdr/README.md).
 
-The `herdr-kit` skill covers the `herdr-app` and `kit` commands and the upstream rule: upstream notifications only prompt a pull into the fork with `scripts/upstream-pull.ps1`, the Kit updates channel stays on Manual, and the upstream installer is never run over the fork.
+The `herdr-kit` skill covers the `herdr-app` and `kit` commands and the upstream rule: upstream notifications only prompt a pull into the fork with `scripts/upstream-pull.ps1`, the Kit updates channel stays on Manual, and the upstream installer is never run over the fork. The skill `herdr-kit` and the knowledge document `herdr_kit_desktop_workspace.md` ship in the Full edition, or in Minimal with the `engineering` or `automation` profile (`--minimal --profiles engineering,automation`).
 
 ## DLSS MFG on RTX 20/30/40
 

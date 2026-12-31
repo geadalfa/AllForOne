@@ -23,4 +23,17 @@ test('privacy reports identify the file and type without emitting the matched va
   const missing = spawnSync(process.execPath, [script, '--history'], { encoding: 'utf8' });
   assert.equal(missing.status, 2);
   assert.match(missing.stderr, /could not read Git history/);
+
+  // The fork slug is allowed; a bare handle or any other repository is still flagged.
+  // The handle is assembled so this file does not match the scanner itself.
+  const handle = 'gead' + 'alfa';
+  const handles = [handle, `${handle}/other`, `${handle}/herdr-kit`, `https://github.com/${handle}/herdr-kit`];
+  fs.writeFileSync(path.join(root, 'handles.md'), `${handles.join('\n')}\n`);
+  const report = JSON.parse(spawnSync(process.execPath, [script, '--json'], { encoding: 'utf8' }).stdout);
+  const flagged = new Set(
+    report.findings
+      .filter((finding) => finding.file === 'handles.md' && finding.id === 'github-handle')
+      .map((finding) => finding.line)
+  );
+  assert.deepEqual([...flagged].sort((a, b) => a - b), [1, 2]);
 });
