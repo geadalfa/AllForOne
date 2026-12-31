@@ -2,7 +2,7 @@
 
 Herdr is a desktop app for running several coding agents in one window. herdr-kit is the layout and mod for it: a Rust engine plus a JS mod that adds a thread list, chat, and a files/changes panel.
 
-The workspace checkout used here is the CEO workspace fork of herdr-kit (`geadalfa/herdr-kit`, branch `main`, MIT). In that fork one thread is led by a PM agent, team members run as OpenCode subagents inside the same thread, the sidebar splits Active and History, and agents post a one-line progress update before and after each tool call.
+The workspace checkout used here is the CEO workspace fork of herdr-kit (`geadalfa/herdr-kit`, branch `main`, MIT). In that fork one thread is led by a PM agent, team members run as OpenCode subagents inside the same thread, the sidebar splits Active and History, threads that are working or waiting on subagents show an animated loading icon, and agents batch a few tool calls before writing one longer progress update: a summary of what just finished plus the next step.
 
 ## Install
 
@@ -38,7 +38,8 @@ The workspace checkout used here is the CEO workspace fork of herdr-kit (`geadal
 
 - One thread per task. The PM agent leads the thread; team members run as subagents in the same thread.
 - The sidebar shows Active threads and History. Use the `kit` CLI to list threads when needed.
-- Every agent posts a short progress line before and after each tool call, so the thread stays readable while tools run.
+- Every agent runs a few tool calls first, then posts one progress update that summarizes what just finished and states the next step, so the thread stays readable without a message per command.
+- A thread that is working, or waiting on subagents or background jobs, shows an animated loading icon in the sidebar. OpenCode wake turns (a subagent finishes and the agent goes on by itself) stay visible as working.
 - The `herdr-kit` skill carries the command list and the upstream rule.
 
 ## Upstream updates

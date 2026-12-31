@@ -12,7 +12,8 @@ The fork used for team work keeps the upstream engine and changes the workspace 
 
 - One thread is led by a PM agent, and team members join as OpenCode subagents in the same thread.
 - The sidebar is split into Active and History.
-- Agents post a one-line progress update before and after each tool call, so the thread stays readable while tools run.
+- Agents batch a few tool calls first, then post one longer progress update: a summary of what just finished plus the next step.
+- Threads that are working, or waiting on subagents or background jobs, show an animated loading icon in the sidebar; OpenCode wake turns (a subagent finishes and the agent goes on by itself) stay visible as working.
 
 ## Commands
 

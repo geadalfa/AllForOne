@@ -7,7 +7,7 @@ description: Use when working with Herdr, its herdr-kit layout and mod, or the C
 
 Herdr is a desktop app for running several coding agents side by side in one window. herdr-kit is the layout and mod that turns it into a workspace: a Rust engine plus a JS mod that provides a thread list, chat, and a files/changes panel.
 
-The active checkout is the CEO workspace fork of herdr-kit (`geadalfa/herdr-kit`, branch `main`, MIT). In that fork a single thread is led by a PM agent, team members run as OpenCode subagents inside the same thread, the sidebar splits Active and History, and every agent posts a one-line progress update before and after each tool call.
+The active checkout is the CEO workspace fork of herdr-kit (`geadalfa/herdr-kit`, branch `main`, MIT). In that fork a single thread is led by a PM agent, team members run as OpenCode subagents inside the same thread, the sidebar splits Active and History, threads that are working or waiting on subagents show an animated loading icon, and agents batch a few tool calls before writing one longer progress update: a summary of what just finished plus the next step.
 
 ## When to activate
 
